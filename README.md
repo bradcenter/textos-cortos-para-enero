@@ -23,7 +23,7 @@ Los títulos usan Cormorant Garamond como reemplazo de Ivyora Text.
 
 ## Frases
 
-En `frases/`: doce imágenes (1080x1350) para los días sin contenido. Se editan y exportan con `node frases/fuente/frases.js`.
+En `frases/`: doce imágenes (1080x1350) para los días sin contenido (`frase-`) y diez más directas, pensadas para compartir (`viral-`). Se editan y exportan con `node frases/fuente/frases.js`.
 
 ## Corto 1: "Yo me elijo" (guion, sin generar)
 
