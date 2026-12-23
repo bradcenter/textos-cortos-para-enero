@@ -1,0 +1,356 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sano//Plan de enero//ES
+X-WR-CALNAME:Sano publicaciones
+BEGIN:VEVENT
+UID:sano-2026-12-24@sano
+DTSTAMP:20261223T000000Z
+DTSTART:20261224T090000
+DURATION:PT30M
+SUMMARY:🌿 Publicar Reel: ponte en tu propia lista
+DESCRIPTION:Carpeta: dic-24-Jue-ponte-en-tu-propia-lista\n\nMe encanta la
+  Navidad: los regalos\, la cena\, mi gente. 🎄 Y este año también ha
+ y un regalo para mí. 🎁\n\nLo hice con mis manos\, con el mismo amor 
+ con que cuido a los míos. 🤎\n\n¿Qué te vas a regalar tú? 👇🏼
+ \n\n#sano #skincarenatural #nontoxic #hechoamano #autocuidado\n
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Publicar Reel: ponte en tu propia lista
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sano-2026-12-29@sano
+DTSTAMP:20261223T000000Z
+DTSTART:20261229T100000
+DURATION:PT30M
+SUMMARY:🌿 Publicar Carrusel: empece por los mios
+DESCRIPTION:Carpeta: dic-29-Mar-empece-por-los-mios\n\nEmpecé Sano para 
+ cuidar de los míos. 🏡\nHoy\, lo que hago con mis manos ha llegado a 
+ muchas familias. 🥹📦\n\nGracias por cada pedido\, por cada mensaje 
+ y por confiarme el cuidado de los tuyos. 🤎\n\n¿Desde cuándo nos aco
+ mpañas? Te leo. 👇🏼\n\n#sano #skincarenatural #nontoxic #hechoaman
+ o #autocuidado\n
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Publicar Carrusel: empece por los mios
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sano-2026-12-31@sano
+DTSTAMP:20261223T000000Z
+DTSTART:20261231T100000
+DURATION:PT30M
+SUMMARY:🌿 Publicar Reel: lo que me llevo
+DESCRIPTION:Carpeta: dic-31-Jue-lo-que-me-llevo\n\nCierro el 2026 orgullo
+ sa. 🥹\n\nDe lo que hicieron mis manos\, del trabajo que amo y de hace
+ rlo con mi hija al lado. 🤎\n\n¿Y tú? ¿Qué te llevas al 2027? Te l
+ eo. 👇🏼✨\n\n#sano #skincarenatural #nontoxic #hechoamano #autocui
+ dado\n
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Publicar Reel: lo que me llevo
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sano-2027-01-01@sano
+DTSTAMP:20261223T000000Z
+DTSTART:20270101T183000
+DURATION:PT30M
+SUMMARY:🌿 Publicar Carrusel animado: este enero no tienes que cambiar
+DESCRIPTION:Carpeta: ene-01-Vie-este-enero-no-tienes-que-cambiar\n\nEste 
+ enero no tienes que cambiar. Solo vuelve a ti\, un día a la vez. 🌿\n
+ Empieza con algo simple\, hecho a mano y con ingredientes naturales.\nYo
+  me elijo\, yo me cuido\, yo sano.\n\n¿Cuál es tu momento de pausa del
+  día? Te leo.\n\n#sano #skincarenatural #nontoxic #hechoamano #autocuid
+ ado\n
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Publicar Carrusel animado: este enero no tienes que cambiar
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sano-2027-01-02@sano
+DTSTAMP:20261223T000000Z
+DTSTART:20270102T183000
+DURATION:PT30M
+SUMMARY:🌿 Publicar Reel: normalicemos navidad en enero
+DESCRIPTION:Carpeta: ene-02-Sáb-normalicemos-navidad-en-enero\n\nNormali
+ cemos seguir celebrando Navidad en enero 🎄🇻🇪\nComo buena venezo
+ lana que soy\, el arbolito se queda hasta que yo diga. ✨\n\nLejos de c
+ asa\, la Navidad dura lo que uno la necesite. ❤️\n\n¿Tú hasta cuá
+ ndo dejas el arbolito? 👇🏼\n\n#venezolanosenelmundo #navidadvenezol
+ ana\n\n#sano #skincarenatural #nontoxic #hechoamano #autocuidado\n
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Publicar Reel: normalicemos navidad en enero
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sano-2027-01-03@sano
+DTSTAMP:20261223T000000Z
+DTSTART:20270103T183000
+DURATION:PT30M
+SUMMARY:🌿 Publicar Frase: nueva yo no
+DESCRIPTION:Carpeta: ene-03-Dom-nueva-yo-no\n\nEste año no quiero una ve
+ rsión nueva de mí. Me gusta la que soy\, lo que hago y la familia que 
+ tengo. 🤎\n\n¿De qué estás orgullosa tú? 👇🏼\n\n#sano #skinca
+ renatural #nontoxic #hechoamano #autocuidado\n
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Publicar Frase: nueva yo no
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sano-2027-01-05@sano
+DTSTAMP:20261223T000000Z
+DTSTART:20270105T183000
+DURATION:PT30M
+SUMMARY:🌿 Publicar Carrusel: cosas que quiero que mi hija lea
+DESCRIPTION:Carpeta: ene-05-Mar-cosas-que-quiero-que-mi-hija-lea\n\nUn d
+ ía mi hija va a abrir este Instagram. Quiero que encuentre esto. 🥹
+ 🤎\n\nQue la amo\, que estuvo a mi lado en todo y que estoy orgullosa 
+ de ella y de lo que hago.\n\n¿Qué te gustaría que tus hijos leyeran d
+ e ti? 👇🏼\n\n#sano #skincarenatural #nontoxic #hechoamano #autocuid
+ ado\n
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Publicar Carrusel: cosas que quiero que mi hija lea
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sano-2027-01-06@sano
+DTSTAMP:20261223T000000Z
+DTSTART:20270106T183000
+DURATION:PT30M
+SUMMARY:🌿 Publicar Carrusel: navidad en enero
+DESCRIPTION:Carpeta: ene-06-Mié-navidad-en-enero\n\nNormalicemos seguir 
+ celebrando Navidad en enero 🎄🇻🇪✨\nComo buena venezolana que s
+ oy\, aquí el arbolito no se toca\, las gaitas siguen sonando 🎶 y tod
+ avía queda una hallaca en el congelador 🫔\n\nPorque cuando uno está
+  lejos\, alargar la Navidad es quedarse un ratito más en casa ❤️\n\
+ n¿Tú hasta cuándo dejas el arbolito? 👇🏼\n\n#venezolanosenelmund
+ o #navidadvenezolana\n\n#sano #skincarenatural #nontoxic #hechoamano #au
+ tocuidado\n
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Publicar Carrusel: navidad en enero
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sano-2027-01-07@sano
+DTSTAMP:20261223T000000Z
+DTSTART:20270107T183000
+DURATION:PT30M
+SUMMARY:🌿 Publicar Frase con foto: me cuidaba como quien corrige un er
+ ror
+DESCRIPTION:Carpeta: ene-07-Jue-me-cuidaba-como-quien-corrige-un-error\n\
+ nCuidarme hoy es un gesto de cariño. 🌿 Y eso también es lo que pong
+ o en cada crema que hago.\n\n¿Cuál es tu ratito favorito para ti?\n\n#
+ sano #skincarenatural #nontoxic #hechoamano #autocuidado\n
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Publicar Frase con foto: me cuidaba como quien corrige un err
+ or
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sano-2027-01-10@sano
+DTSTAMP:20261223T000000Z
+DTSTART:20270110T183000
+DURATION:PT30M
+SUMMARY:🌿 Publicar Frase con foto: hago lo que amo
+DESCRIPTION:Carpeta: ene-10-Dom-hago-lo-que-amo\n\nHago lo que amo y lo h
+ ago con mis manos. 🙌🏼\n\nHay días de risas\, de desorden y de muc
+ hísima crema. Y no lo cambio por nada. 🤎\n\n¿Qué es eso que tú am
+ as hacer?\n\n#sano #skincarenatural #nontoxic #hechoamano #autocuidado\n
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Publicar Frase con foto: hago lo que amo
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sano-2027-01-12@sano
+DTSTAMP:20261223T000000Z
+DTSTART:20270112T183000
+DURATION:PT30M
+SUMMARY:🌿 Publicar Carrusel: maternando y creando
+DESCRIPTION:Carpeta: ene-12-Mar-maternando-y-creando\n\nSoy mamá y hago 
+ Sano. Todo al mismo tiempo\, con risas\, con desorden y con mucho orgull
+ o. 🥹\n\nHija\, si un día ves esto: todo lo hago amándote. ❤️\n\
+ n¿Quién más está maternando y creando? 🙋🏻‍♀️\n\n#sano #s
+ kincarenatural #nontoxic #hechoamano #autocuidado\n
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Publicar Carrusel: maternando y creando
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sano-2027-01-14@sano
+DTSTAMP:20261223T000000Z
+DTSTART:20270114T183000
+DURATION:PT30M
+SUMMARY:🌿 Publicar Frase con foto: maternar y crear
+DESCRIPTION:Carpeta: ene-14-Jue-maternar-y-crear\n\nNo tengo que escoger 
+ entre ser mamá y crear. Las dos cosas me hacen quien soy. 🤎\n\n¿Cu
+ áles son las tuyas?\n\n#sano #skincarenatural #nontoxic #hechoamano #au
+ tocuidado\n
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Publicar Frase con foto: maternar y crear
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sano-2027-01-15@sano
+DTSTAMP:20261223T000000Z
+DTSTART:20270115T183000
+DURATION:PT30M
+SUMMARY:🌿 Publicar Reel: volver a lo simple
+DESCRIPTION:Carpeta: ene-15-Vie-volver-a-lo-simple\n\nA mano\, poquito a 
+ poco\, con ingredientes simples. Así hago cada crema. 🌿\n\nLo hecho 
+ con amor se nota. 🤎\n\n¿Cuál es tu favorita?\n\n#sano #skincarenatu
+ ral #nontoxic #hechoamano #autocuidado\n
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Publicar Reel: volver a lo simple
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sano-2027-01-17@sano
+DTSTAMP:20261223T000000Z
+DTSTART:20270117T183000
+DURATION:PT30M
+SUMMARY:🌿 Publicar Frase para compartir: mandale esto a la amiga
+DESCRIPTION:Carpeta: ene-17-Dom-mandale-esto-a-la-amiga\n\nYa sabes a qui
+ én mandárselo. 💌\n\nEtiquétala y dile lo orgullosa que estás de e
+ lla. 🤎\n\n#sano #skincarenatural #nontoxic #hechoamano #autocuidado\n
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Publicar Frase para compartir: mandale esto a la amiga
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sano-2027-01-19@sano
+DTSTAMP:20261223T000000Z
+DTSTART:20270119T183000
+DURATION:PT30M
+SUMMARY:🌿 Publicar Frase con foto: mi piel me enseno
+DESCRIPTION:Carpeta: ene-19-Mar-mi-piel-me-enseno\n\nEscuchar mi piel me 
+ trajo hasta aquí: a hacer mis propias cremas\, simples y a mano. 🌿\n
+ \n¿Qué has aprendido tú de la tuya?\n\n#sano #skincarenatural #nontox
+ ic #hechoamano #autocuidado\n
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Publicar Frase con foto: mi piel me enseno
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sano-2027-01-21@sano
+DTSTAMP:20261223T000000Z
+DTSTART:20270121T183000
+DURATION:PT30M
+SUMMARY:🌿 Publicar Frase con foto: orgullosa de lo que hago
+DESCRIPTION:Carpeta: ene-21-Jue-orgullosa-de-lo-que-hago\n\nDetrás de ca
+ da caja hay unas manos\, una familia y muchísimo amor. 📦🤎\n\nGrac
+ ias por recibir un pedacito de lo que hago.\n\n¿Qué has hecho tú que 
+ te llene de orgullo?\n\n#sano #skincarenatural #nontoxic #hechoamano #au
+ tocuidado\n
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Publicar Frase con foto: orgullosa de lo que hago
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sano-2027-01-22@sano
+DTSTAMP:20261223T000000Z
+DTSTART:20270122T183000
+DURATION:PT30M
+SUMMARY:🌿 Publicar Carrusel: lo que mi hija aprende mirandome
+DESCRIPTION:Carpeta: ene-22-Vie-lo-que-mi-hija-aprende-mirandome\n\nElla 
+ me mira crear. Y yo quiero que vea a una mamá feliz con lo que hace. 
+ 👀🤎\n\nMándaselo a una mamá de la que estés orgullosa. 💌\n\n#
+ sano #skincarenatural #nontoxic #hechoamano #autocuidado\n
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Publicar Carrusel: lo que mi hija aprende mirandome
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sano-2027-01-24@sano
+DTSTAMP:20261223T000000Z
+DTSTART:20270124T183000
+DURATION:PT30M
+SUMMARY:🌿 Publicar Frase con foto: amo lo que hago
+DESCRIPTION:Carpeta: ene-24-Dom-amo-lo-que-hago\n\nAmo lo que hago. Y amo
+  todavía más por quién lo hago. ❤️\n\n¿Quién es tu razón?\n\n#
+ sano #skincarenatural #nontoxic #hechoamano #autocuidado\n
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Publicar Frase con foto: amo lo que hago
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sano-2027-01-26@sano
+DTSTAMP:20261223T000000Z
+DTSTART:20270126T183000
+DURATION:PT30M
+SUMMARY:🌿 Publicar Frase con foto: no buscaba hacer jabones
+DESCRIPTION:Carpeta: ene-26-Mar-no-buscaba-hacer-jabones\n\nAsí empezó 
+ Sano: queriendo cuidar de los míos. 🏡\nY hoy cuidamos a muchas famil
+ ias más. 🥹\n\nGracias por ser parte de esta historia. 🤎\n\n#sano 
+ #skincarenatural #nontoxic #hechoamano #autocuidado\n
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Publicar Frase con foto: no buscaba hacer jabones
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sano-2027-01-28@sano
+DTSTAMP:20261223T000000Z
+DTSTART:20270128T183000
+DURATION:PT30M
+SUMMARY:🌿 Publicar Frase para compartir: rutina de skincare de mama
+DESCRIPTION:Carpeta: ene-28-Jue-rutina-de-skincare-de-mama\n\nEl mejor pa
+ so de mi rutina: tenerla al lado. 🥰\n\n¿Quién te acompaña en la tu
+ ya?\n\n#sano #skincarenatural #nontoxic #hechoamano #autocuidado\n
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Publicar Frase para compartir: rutina de skincare de mama
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sano-2027-01-31@sano
+DTSTAMP:20261223T000000Z
+DTSTART:20270131T183000
+DURATION:PT30M
+SUMMARY:🌿 Publicar Frase con foto: tratate bonito
+DESCRIPTION:Carpeta: ene-31-Dom-tratate-bonito\n\nSe acaba enero y me voy
+  orgullosa de este mes. 🤎\n\nTrátate bonito\, que tú también te lo
+  mereces. 🌿 ¿Qué fue lo mejor de tu enero?\n\n#sano #skincarenatura
+ l #nontoxic #hechoamano #autocuidado\n
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Publicar Frase con foto: tratate bonito
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
