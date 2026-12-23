@@ -16,5 +16,5 @@
 - Le faltó que lo guardaran, lo compartieran y siguieran la cuenta: cerrar cada carrusel con una sola invitación clara.
 - Las cifras son de Ori y no se escriben aquí, porque el repositorio es público.
 
-- Postales: Ori pidio un estilo boho elegante: papel crema, foto en arco, flores secas, terracota y oliva. No usar cuaderno, sellos ni la foto a pagina completa con degradado oscuro. Plantilla: `postal-navidad/fuente/boho.js`.
+- Postales: boho pero elegante. Pared de yeso crema, sombra suave de ramas, mucho aire, letra delgada en cafe, pocos elementos. No usar dibujos de flores, naranja fuerte, cuaderno, sellos ni degradado oscuro. Plantilla: `postal-navidad/fuente/fina.js`.
 - No cambiar el color de las fotos de Ori: sin filtros. Solo una sombra suave donde va el texto.
