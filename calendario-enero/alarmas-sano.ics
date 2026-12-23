@@ -90,6 +90,26 @@ TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:sano-2026-12-30@sano
+DTSTAMP:20261223T000000Z
+DTSTART:20261230T100000
+DURATION:PT30M
+SUMMARY:🌿 Publicar Carrusel: lo que me salvo en el concierto
+DESCRIPTION:Carpeta: dic-30-Mié-lo-que-me-salvo-en-el-concierto\n\nNo ti
+ enes idea de lo que me salvó en el concierto de Rawayana. 🎶🇻🇪\
+ n\nGrité\, salté\, bailé\, sudé como nunca... y mis axilas frescas\,
+  de pana. 😎 Mis amigas lo probaron y se quedaron con uno.\n\nAll Day 
+ Sano: sin aluminio\, sin bicarbonato y sin fragancia sintética. 🌿\n\
+ n¿A ti también te ha dado pena levantar los brazos? 🙈👇🏼\n\n#r
+ awayana #venezolanosenelmundo\n\n#sano #skincarenatural #nontoxic #hecho
+ amano #autocuidado\n
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Publicar Carrusel: lo que me salvo en el concierto
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:sano-2026-12-31@sano
 DTSTAMP:20261223T000000Z
 DTSTART:20261231T100000
@@ -231,6 +251,23 @@ TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:sano-2027-01-09@sano
+DTSTAMP:20261223T000000Z
+DTSTART:20270109T183000
+DURATION:PT30M
+SUMMARY:🌿 Publicar Carrusel: que jabon eres hoy
+DESCRIPTION:Carpeta: ene-09-Sáb-que-jabon-eres-hoy\n\n¿Qué jabón eres
+  hoy? 🧼✨\n\nYo hoy amanecí Turmeric Glow: con ganas de brillar. 
+ ☀️\n\n¿Y tú? Cuéntame cuál te tocó y mándaselo a tu amiga. 
+ 👇🏼💌\n\n#sano #skincarenatural #nontoxic #hechoamano #autocuidad
+ o\n
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Publicar Carrusel: que jabon eres hoy
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:sano-2027-01-10@sano
 DTSTAMP:20261223T000000Z
 DTSTART:20270110T183000
@@ -260,6 +297,23 @@ DESCRIPTION:Carpeta: ene-12-Mar-maternando-y-creando\n\nSoy mamá y hago
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Publicar Carrusel: maternando y creando
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sano-2027-01-13@sano
+DTSTAMP:20261223T000000Z
+DTSTART:20270113T183000
+DURATION:PT30M
+SUMMARY:🌿 Publicar Carrusel: detox de axilas
+DESCRIPTION:Carpeta: ene-13-Mié-detox-de-axilas\n\nLa receta que uso par
+ a pasarme al desodorante natural. 🌿 Guárdala. 📌\n\nCarbón activa
+ do\, vinagre de manzana y paciencia. 😅 Lee los cuidados de la lámina
+  5 antes de hacerlo.\n\nComenta DETOX y te la mando. 💌\n\n#sano #skin
+ carenatural #nontoxic #hechoamano #autocuidado\n
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Publicar Carrusel: detox de axilas
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -296,6 +350,23 @@ TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:sano-2027-01-16@sano
+DTSTAMP:20261223T000000Z
+DTSTART:20270116T183000
+DURATION:PT30M
+SUMMARY:🌿 Publicar Carrusel: mi vida en sano
+DESCRIPTION:Carpeta: ene-16-Sáb-mi-vida-en-sano\n\nMi vida en Sano\, fot
+ o por foto. 📸🤎\n\nBatir\, decorar\, empacar y volver a empezar. To
+ do hecho a mano\, con mi hija al lado. 🥰\n\n¿Cuál es tu foto favori
+ ta? 👇🏼\n\n#sano #skincarenatural #nontoxic #hechoamano #autocuidad
+ o\n
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Publicar Carrusel: mi vida en sano
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:sano-2027-01-17@sano
 DTSTAMP:20261223T000000Z
 DTSTART:20270117T183000
@@ -323,6 +394,25 @@ DESCRIPTION:Carpeta: ene-19-Mar-mi-piel-me-enseno\n\nEscuchar mi piel me
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Publicar Frase con foto: mi piel me enseno
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sano-2027-01-20@sano
+DTSTAMP:20261223T000000Z
+DTSTART:20270120T183000
+DURATION:PT30M
+SUMMARY:🌿 Publicar Carrusel: la palabra fragancia
+DESCRIPTION:Carpeta: ene-20-Mié-la-palabra-fragancia\n\nLa palabra “fr
+ agancia” puede esconder muchos ingredientes. 👀\n\nNo es para asusta
+ rte. Es para que leas tu etiqueta y preguntes. 🌿 Yo empecé así\, po
+ r los míos.\n\nVe a tu baño\, busca “fragrance” y cuéntame en cu
+ ántos productos la encontraste. 👇🏼\n\nFuente: FDA\, Fragrances in
+  Cosmetics.\n\n#sano #skincarenatural #nontoxic #hechoamano #autocuidado
+ \n
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Publicar Carrusel: la palabra fragancia
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -391,6 +481,23 @@ TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:sano-2027-01-27@sano
+DTSTAMP:20261223T000000Z
+DTSTART:20270127T183000
+DURATION:PT30M
+SUMMARY:🌿 Publicar Carrusel: mensajes que me alegran el dia
+DESCRIPTION:Carpeta: ene-27-Mié-mensajes-que-me-alegran-el-dia\n\nEstos 
+ mensajes me alegran el día. 🥹💌\n\nSon sus palabras\, no las mías
+ . Gracias por confiar en lo que hago con mis manos. 🤎\n\n¿Ya probast
+ e Sano? Déjame el tuyo aquí. 👇🏼\n\n#sano #skincarenatural #nonto
+ xic #hechoamano #autocuidado\n
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Publicar Carrusel: mensajes que me alegran el dia
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:sano-2027-01-28@sano
 DTSTAMP:20261223T000000Z
 DTSTART:20270128T183000
@@ -402,6 +509,23 @@ DESCRIPTION:Carpeta: ene-28-Jue-rutina-de-skincare-de-mama\n\nEl mejor pa
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Publicar Frase para compartir: rutina de skincare de mama
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sano-2027-01-29@sano
+DTSTAMP:20261223T000000Z
+DTSTART:20270129T183000
+DURATION:PT30M
+SUMMARY:🌿 Publicar Carrusel: 7 ingredientes cero misterio
+DESCRIPTION:Carpeta: ene-29-Vie-7-ingredientes-cero-misterio\n\n7 ingredi
+ entes. Cero misterio. 🌿\n\nEsto es todo lo que lleva mi desodorante A
+ ll Day Sano. Sin aluminio\, sin bicarbonato y sin fragancia sintética.\
+ n\n¿Cuál no conocías? 👇🏼\n\n#sano #skincarenatural #nontoxic #h
+ echoamano #autocuidado\n
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Publicar Carrusel: 7 ingredientes cero misterio
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT

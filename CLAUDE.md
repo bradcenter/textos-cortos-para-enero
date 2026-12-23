@@ -10,3 +10,8 @@
 - Todo se hace sin gastar créditos, salvo que Ori apruebe el costo.
 - Origen: Ori empezó Sano para cuidar de los suyos y hoy la marca ha llegado a muchas familias.
 - No publicar una cifra de pedidos o familias hasta que Ori confirme el total (el número de un pedido no es el total).
+
+## Lo que funciona en Instagram
+- El carrusel "Para la que tiene a su gente lejos. Yo también soy esa." tuvo muy buen alcance: foto real de familia en la portada, frase para la comunidad que vive lejos de los suyos, publicado en colaboración con la cuenta personal de Ori y en Facebook.
+- Le faltó que lo guardaran, lo compartieran y siguieran la cuenta: cerrar cada carrusel con una sola invitación clara.
+- Las cifras son de Ori y no se escriben aquí, porque el repositorio es público.
