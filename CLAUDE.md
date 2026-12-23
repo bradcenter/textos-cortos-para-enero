@@ -18,3 +18,4 @@
 
 - Postales: simples. La foto de Ori completa, sin filtro, con pocos dibujos de linea fina en crema encima (bolas de Navidad, burbujas, estrellas) y letra manuscrita. No usar fondo boho, arcos, sombras de ramas, cuaderno, sellos ni degradado oscuro. Plantilla: `postal-navidad/fuente/linea.js`.
 - No cambiar el color de las fotos de Ori: sin filtros. Solo una sombra suave donde va el texto.
+- Carruseles y postales con fotos de Ori: la foto llena toda la imagen y es la protagonista, letra a mano crema grande (Allura con trazo extra para que se lea) y pocos dibujos de linea finos (bolas, estrellas, luces como fuegos artificiales). No le gustaron: franjas de color, marcos crema, letra gruesa en bloque, munequitos de colores. Plantilla: `carrusel-31-dic/fuente/exportar.js`.
