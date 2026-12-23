@@ -28,3 +28,8 @@ Sube las 3 en orden, una detrás de otra. Pon el sticker en el espacio libre.
    2: ENCUESTA: Crema / Sérum
    3: PREGUNTA: "Mi piel necesita..."
    Contesta cada una por mensaje, con tu recomendación.
+
+6. CONCIERTO (30 de diciembre, el día del Reel)
+   1: BARRA con el emoji 🔥
+   2: ENCUESTA: Hasta quedar sin voz / Bajito
+   3: ENLACE a shopsano.co/products/all-day-sano

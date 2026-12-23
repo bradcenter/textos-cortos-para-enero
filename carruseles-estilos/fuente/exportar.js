@@ -9,15 +9,15 @@ const logo=(c,x=485,y=1190)=>`<div class=a style="left:${x}px;top:${y}px;width:1
 const im=(n,x,y,w,h,st='',pos='center')=>`<div class=a style="left:${x}px;top:${y}px;width:${w}px;height:${h}px;background:url(${foto(n)}) ${pos}/cover;${st}"></div>`;
 
 // 1. Cartel de concierto
-const esc=(h,l=1)=>`<style>body{background:#2a1420;color:${CR}}</style><svg class=a width=1080 height=1350><defs><linearGradient id=g x1=0 y1=0 x2=0 y2=1><stop offset=0 stop-color=#E3B04A stop-opacity=.75 /><stop offset=1 stop-color=#E3B04A stop-opacity=0 /></linearGradient><linearGradient id=r x1=0 y1=0 x2=0 y2=1><stop offset=0 stop-color=#C8442B stop-opacity=.85 /><stop offset=1 stop-color=#C8442B stop-opacity=0 /></linearGradient></defs><path d="M120 0L-160 1100H330Z" fill=url(#r) /><path d="M330 0L250 1150H760Z" fill=url(#g) opacity=.55 /><path d="M750 0L320 1150H830Z" fill=url(#r) opacity=.7 /><path d="M960 0L750 1100H1240Z" fill=url(#g) opacity=.6 />${[...Array(14)].map((_,i)=>{const x=i*84-10,y=1235+(i*37%46);return `<circle cx=${x+30} cy=${y} r=38 fill=#12080e /><rect x=${x-14} y=${y+26} width=90 height=200 rx=40 fill=#12080e />`+(i%3==1?`<path d="M${x-2} ${y+70}L${x-22} ${y-95}" stroke=#12080e stroke-width=24 stroke-linecap=round />`:'')}).join('')}</svg>${h}`;
 const gr=(t,z,y)=>`<h1 class="a c" style="top:${y}px;font-size:${z}px">${t}</h1>`;
+const vivo=(f,t,z,sub='',pos='center',top=0)=>`<style>body{background:#1a0d14;color:${CR}}</style>${im(f,0,0,1080,1350,'',pos)}<div class=a style="inset:0;background:linear-gradient(${top?'rgba(26,13,20,.85),rgba(26,13,20,.35) 45%,transparent 62%':'transparent 30%,rgba(26,13,20,.9) 80%'})"></div><div class="a c" style="${top?'top:90px':'bottom:90px'}"><h1 style="font-size:${z}px">${t}</h1><div style="font-size:48px;line-height:1.3;letter-spacing:-.02em;margin-top:26px">${sub}</div></div>`;
 const concierto=[
-esc(gr('LO QUE<br>ME SALVÓ<br>EN EL CONCIERTO<br>DE RAWAYANA',116,300)+`<div class="a c" style="top:860px;font-size:90px">🎶🇻🇪</div>`),
-esc(gr('Siempre me ha<br>dado pena ir a<br>un concierto.',122,300)+`<div class="a c" style="top:790px;font-size:52px;line-height:1.3;letter-spacing:-.02em">No por la música.<br>Por mis axilas. 🙈</div>`),
-esc(gr('¿Levantar los<br>brazos para gritar?',98,220)+gr('¡Ay, qué<br>pena!',200,500)),
+vivo('concierto-ori','LO QUE ME SALVÓ<br>EN EL CONCIERTO<br>DE RAWAYANA 🎶',104,'(y a las narices de mis amigas 😂)','50% 45%')+im('all-day-claro-1',730,70,290,290,`border-radius:50%;border:10px solid ${CR};transform:rotate(8deg);background-size:420px;`,'50% 62%'),
+vivo('concierto-brazos','Siempre me ha<br>dado pena ir a<br>un concierto.',112,'No por la música.<br>Por mis axilas. 🙈','center 60%'),
+vivo('concierto-mano','¿Levantar los<br>brazos para gritar?<br>¡Ay, qué pena!',98,'','center 60%'),
 `<style>body{background:#1c0f0a;color:${CR}}</style>${im('all-day',0,0,1080,1350,'','center 60%')}<div class=a style="inset:0;background:linear-gradient(rgba(28,15,10,.88),rgba(28,15,10,.55) 26%,transparent 44%)"></div>${gr('Pero esta vez<br>llevé All Day Sano.',98,80)}`,
-esc(gr('GRITÉ.<br>SALTÉ.<br>BAILÉ.',210,150)+gr('Sudé como nunca. 😅',84,900)),
-esc(gr('Y mis axilas<br>frescas,<br>de pana. 😎',150,170)+`<div class="a c" style="top:740px;font-size:50px;line-height:1.3;letter-spacing:-.02em">Mis amigas lo probaron<br>y se quedaron con uno.</div>`),
+vivo('concierto-brazo','GRITÉ. SALTÉ.<br>BAILÉ.',140,'Sudé como nunca. 😅','center 35%'),
+vivo('concierto-amigas','Y mis axilas frescas,<br>de pana. 😎',92,'Mis amigas lo probaron. Les salvé<br>la vida y las narices a todas. 😂','center 78%'),
 `<style>body{background:#C8442B;color:${OS}}</style><div class=a style="left:90px;top:120px;width:900px;height:900px;background:${CR};border-radius:36px;-webkit-mask:radial-gradient(circle 34px at 0 610px,transparent 98%,#000) left/51% 100% no-repeat,radial-gradient(circle 34px at 100% 610px,transparent 98%,#000) right/51% 100% no-repeat"><div class="a c" style="top:60px;font-size:34px;letter-spacing:.2em">ENTRADA GENERAL</div><h1 class="a c" style="top:130px;font-size:150px">ALL DAY<br>SANO</h1><div class="a c" style="top:480px;font-size:40px">Desodorante natural en crema</div><div class=a style="left:60px;right:60px;top:608px;border-top:6px dashed ${RO}"></div><div class="a c" style="top:655px;font-size:44px;line-height:1.42">Sin aluminio<br>Sin bicarbonato<br>Sin fragancia sintética</div></div><h1 class="a c" style="top:1070px;font-size:60px;color:${CR}">¿A ti también te ha pasado? 👇🏼</h1>${logo(CR)}`];
 
 // 2. Cuaderno de recetas
@@ -56,16 +56,16 @@ men2('“Me encantó! Mi piel es sensible […] y este no me ha irritado ni nada
 men2('“It’s creamy, doesn’t cause irritation, and holds up quite well in the Florida heat.”','Lauren · All Day Sano',RO,OS,76),
 `<style>body{background:${OL};color:${CR}}</style><h1 class="a c" style="top:310px;font-size:150px">Gracias<br>por<br>escribirme.</h1><div class="a c" style="top:850px;font-size:52px;line-height:1.3;letter-spacing:-.02em">Leo cada mensaje.<br>Déjame el tuyo aquí 👇🏼</div>${logo(CR)}`];
 
-// 5. Muestrario
-const mu=(bg,c,no,d,e)=>`<div style="flex:1;background:${bg};position:relative"><div style="position:absolute;right:50px;top:40px;font-size:150px">${e}</div><div style="position:absolute;left:60px;right:60px;bottom:40px;background:#fff;color:${OS};padding:28px 34px"><div style="font-size:62px;letter-spacing:-.045em;line-height:1.05">${no}</div><div style="font-size:34px;margin-top:10px;letter-spacing:-.02em">${d}</div></div></div>`;
-const dos=(a,z)=>`<style>body{display:flex;flex-direction:column}</style>${mu(...a)}${mu(...z)}`;
-const ingredientes=[
-`<style>body{background:#fff;color:${OS}}</style><div class=a style="left:0;top:0;width:1080px;height:620px;display:flex">${['#EBD9B0','#E9DFCF','#F6F1E6','#D9C9A3','#C9B8A6','#DDE1DC','#B9C0BD'].map(x=>`<div style="flex:1;background:${x}"></div>`).join('')}</div><h1 class=a style="left:70px;top:680px;font-size:122px">7 ingredientes.<br>Cero misterio.</h1><div class=a style="left:74px;top:965px;font-size:46px;line-height:1.3;letter-spacing:-.02em">Lo que lleva mi desodorante<br>All Day Sano 👉🏼</div>${logo(OS,900,1190)}`,
-dos(['#EBD9B0',OS,'Manteca de karité','Nutre y suaviza la piel','🌿'],['#E9DFCF',OS,'Sebo de res','Nutre y apoya la barrera natural','🐄']),
-dos(['#F1E8D6',OS,'Aceite de coco','Suaviza mientras lo llevas puesto','🥥'],['#D9C9A3',OS,'Arrurruz','Absorbe la humedad','🌾']),
-dos(['#C9B8A6',OS,'Arcilla de caolín','Absorbe y ayuda con el olor','🏺'],['#DDE1DC',OS,'Hidróxido de magnesio','Neutraliza el olor','💧']),
-`<style>body{background:#B9C0BD}</style>${im('all-day',0,0,1080,860,'','center 72%')}<div class=a style="left:60px;right:60px;top:900px;background:#fff;color:${OS};padding:34px 40px"><div style="font-size:70px;letter-spacing:-.045em">Zinc no nano</div><div style="font-size:38px;margin-top:8px;letter-spacing:-.02em">Ayuda a controlar el olor</div></div>${logo(OS)}`,
-`<style>body{background:${OL};color:${CR}}</style><h1 class=a style="left:80px;top:170px;font-size:124px;line-height:1.16"><s>Aluminio</s><br><s>Bicarbonato</s><br><s>Fragancia<br>sintética</s></h1><div class=a style="left:80px;top:850px;font-size:58px;line-height:1.25;letter-spacing:-.03em">Eso no lo vas a encontrar aquí.<br>¿Ya lees tus etiquetas? 👀</div>${logo(CR)}`];
+// 5. Desodorante, editorial claro
+const cl=(f,t,sub='',z=112,pos='center top',x='')=>`<style>body{background:#d9c4a6;color:${OS}}h1{font-family:C,"Noto Color Emoji";letter-spacing:-.025em;line-height:.98}</style>${im(f,0,0,1080,1350,'',pos)}<div class=a style="inset:0;background:linear-gradient(rgba(249,242,228,.82),rgba(249,242,228,.45) 38%,transparent 56%)"></div><div class=a style="left:80px;right:80px;top:95px"><h1 style="font-size:${z}px">${t}</h1><div style="font-size:42px;line-height:1.35;letter-spacing:-.02em;margin-top:28px">${sub}</div></div>${x}`;
+const desodorante=[
+cl('all-day-claro-1','Un desodorante<br>para pieles<br>sensibles.','All Day Sano, hecho a mano 🤎',138),
+cl('all-day-claro-2','Karité y coco','Nutren y suavizan tu piel<br>mientras lo llevas puesto.',138),
+`<style>body{background:#1c0f0a;color:${CR}}h1{font-family:C}</style>${im('all-day',0,0,1080,1350,'','center 60%')}<div class=a style="inset:0;background:linear-gradient(rgba(28,15,10,.9),rgba(28,15,10,.5) 28%,transparent 46%)"></div><div class=a style="left:80px;right:80px;top:85px"><h1 style="font-size:124px;letter-spacing:-.025em">Arrurruz y caolín</h1><div style="font-size:42px;line-height:1.35;letter-spacing:-.02em;margin-top:18px">Absorben la humedad y ayudan<br>con el olor, todo el día.</div></div>`,
+`<style>body{background:${BE};color:${OS}}h1{font-family:C;letter-spacing:-.025em}</style><div class=a style="left:80px;top:110px;font-size:42px">Lo que NO lleva</div><h1 class=a style="left:76px;top:190px;font-size:150px;line-height:1.08"><s>Aluminio</s><br><s>Bicarbonato</s><br><s>Fragancia<br>sintética</s></h1>${im('all-day-claro-1',0,900,1080,450,'','center 64%')}`,
+cl('all-day-claro-2','Cómo se usa','1. Axila limpia y seca<br>2. Un poquito, con los dedos<br>3. De noche y otra vez en la mañana',128),
+`<style>body{background:${OL};color:${CR}}h1{font-family:C;letter-spacing:-.02em}</style><h1 class="a c" style="top:300px;left:70px;right:70px;font-size:108px;line-height:1.12">“Excelente producto<br>de verdad te protege<br>todo el día”</h1><div class="a c" style="top:890px;font-size:42px">Yohanna · reseña en shopsano.co</div>${logo(CR,485,1130)}`,
+`<style>body{background:#2c3414;color:${CR}}h1{font-family:C,"Noto Color Emoji";letter-spacing:-.025em}</style>${im('all-day-vela',0,0,1080,1350,'','30% bottom')}<div class=a style="inset:0;background:linear-gradient(rgba(20,24,8,.88),rgba(20,24,8,.6) 34%,transparent 58%)"></div><div class="a c" style="top:100px"><h1 style="font-size:150px;line-height:1">Comenta<br>ALL DAY</h1><div style="font-size:46px;margin-top:26px;letter-spacing:-.02em">y te paso el enlace 💌</div></div>`];
 
 // 7. Foto oscura con dato
 const osc=(f,t,d,z=84,pos='center',cen=0)=>`<style>body{background:#120c08;color:#fff}</style>${im(f,0,0,1080,1350,'filter:brightness(.72) saturate(.8)',pos)}<div class=a style="inset:0;background:linear-gradient(transparent 22%,rgba(14,9,6,.72) 52%,rgba(14,9,6,.96) 80%)"></div><div class=a style="left:80px;right:80px;bottom:190px;${cen?'text-align:center':''}"><h1 style="font-size:${z}px;line-height:1.08">${t}</h1><div style="font-size:39px;line-height:1.42;letter-spacing:-.02em;margin-top:30px">${d}</div></div>${logo(CR,485,1200)}`;
@@ -74,7 +74,7 @@ osc('crema-batida','La palabra “fragancia” puede esconder muchos ingrediente
 osc('sano-glow','En la etiqueta solo ves una palabra','En Estados Unidos, una marca puede escribir “fragrance” sin decir qué lleva esa mezcla.<br><span style="font-size:28px;opacity:.8">Fuente: FDA</span>',84,'center 30%'),
 osc('harvest-mano','“Unscented” no siempre es “sin fragancia”','Puede llevar un poquito para tapar otros olores. Si tienes dudas, pregúntale a la marca.<br><span style="font-size:28px;opacity:.8">Fuente: FDA</span>',84,'center 45%'),
 osc('soul-hojas','Cómo leo yo una etiqueta','1. Busco “fragrance” o “parfum”<br>2. Miro si reconozco los nombres<br>3. Si no entiendo algo, pregunto<br>4. Pruebo primero en una zona chiquita',84,'center 40%'),
-osc('all-day','All Day Sano: sin fragancia sintética','Karité, sebo de res, aceite de coco, arrurruz, caolín, magnesio y zinc. Todo con nombre.',84,'center 60%'),
+osc('all-day','All Day Sano: sin fragancia sintética','Karité, coco, arrurruz y caolín, entre otros. La lista completa está en la etiqueta.',84,'center 60%'),
 osc('ori-crema','Empecé a leer etiquetas por los míos','Hoy hago lo que quería encontrar para ellos.<br>Mándaselo a quien también lee la letra chiquita.',84,'52% center')];
 
 // 6. Album de fotos
@@ -88,6 +88,6 @@ alb(pol('ori-panuelo',140,150,800,-2,'Empacando feliz 🥰','center 20%')),
 alb(pol('ori-lado',140,150,800,2,'Orgullosa de todo esto ✨','center 45%')),
 alb(`<h1 class="a c" style="top:330px;font:180px/.98 K">Todo hecho<br>a mano,<br>con mi hija<br>al lado ❤️</h1>${logo(CA)}`)];
 
-const T={concierto,detox,jabones,mensajes,ingredientes,fragancia,album};
+const T={concierto,detox,jabones,mensajes,desodorante,fragancia,album};
 (async()=>{const br=await chromium.launch();await Promise.all(Object.entries(T).filter(([k])=>!process.argv[2]||k==process.argv[2]).map(async([k,L])=>{const p=await br.newPage({viewport:{width:1080,height:1350}}),d=path.join(__dirname,'..',k);fs.mkdirSync(d,{recursive:true});
 for(let i=0;i<L.length;i++){await p.setContent(css+L[i]);await p.evaluate(()=>document.fonts.ready);const w=await p.evaluate(()=>[...document.querySelectorAll('h1,div')].filter(e=>e.scrollWidth>e.clientWidth+2&&e.innerText).length);if(w)console.log(k,i+1,'texto ancho',w);await p.screenshot({path:path.join(d,`lamina-${i+1}.png`)})}}));await br.close()})();
