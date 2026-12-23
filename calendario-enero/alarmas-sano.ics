@@ -94,7 +94,7 @@ UID:sano-2026-12-30@sano
 DTSTAMP:20261223T000000Z
 DTSTART:20261230T100000
 DURATION:PT30M
-SUMMARY:🌿 Publicar Carrusel: lo que me salvo en el concierto
+SUMMARY:🌿 Publicar Reel: lo que me salvo en el concierto
 DESCRIPTION:Carpeta: dic-30-Mié-lo-que-me-salvo-en-el-concierto\n\nNo ti
  enes idea de lo que me salvó en el concierto de Rawayana. 🎶🇻🇪\
  n\nGrité\, salté\, bailé\, sudé como nunca... y mis axilas frescas\,
@@ -105,7 +105,7 @@ DESCRIPTION:Carpeta: dic-30-Mié-lo-que-me-salvo-en-el-concierto\n\nNo ti
  amano #autocuidado\n
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Publicar Carrusel: lo que me salvo en el concierto
+DESCRIPTION:Publicar Reel: lo que me salvo en el concierto
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -450,6 +450,24 @@ TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:sano-2027-01-23@sano
+DTSTAMP:20261223T000000Z
+DTSTART:20270123T183000
+DURATION:PT30M
+SUMMARY:🌿 Publicar Carrusel: lo que me salvo carrusel
+DESCRIPTION:Carpeta: ene-23-Sáb-lo-que-me-salvo-carrusel\n\nFotos reales
+  de esa noche. 📸🇻🇪\n\nSiempre me había dado pena levantar los 
+ brazos en un concierto. Esta vez no. 🙌🏼\n\nMi All Day Sano aguant
+ ó conmigo de principio a fin. ☀️\n\n¿Cuál fue el último conciert
+ o que gozaste? 👇🏼\n\n#rawayana #venezolanosenelmundo\n\n#sano #ski
+ ncarenatural #nontoxic #hechoamano #autocuidado\n
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Publicar Carrusel: lo que me salvo carrusel
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:sano-2027-01-24@sano
 DTSTAMP:20261223T000000Z
 DTSTART:20270124T183000
@@ -517,15 +535,16 @@ UID:sano-2027-01-29@sano
 DTSTAMP:20261223T000000Z
 DTSTART:20270129T183000
 DURATION:PT30M
-SUMMARY:🌿 Publicar Carrusel: 7 ingredientes cero misterio
-DESCRIPTION:Carpeta: ene-29-Vie-7-ingredientes-cero-misterio\n\n7 ingredi
- entes. Cero misterio. 🌿\n\nEsto es todo lo que lleva mi desodorante A
- ll Day Sano. Sin aluminio\, sin bicarbonato y sin fragancia sintética.\
- n\n¿Cuál no conocías? 👇🏼\n\n#sano #skincarenatural #nontoxic #h
- echoamano #autocuidado\n
+SUMMARY:🌿 Publicar Carrusel: mi desodorante all day
+DESCRIPTION:Carpeta: ene-29-Vie-mi-desodorante-all-day\n\nUn desodorante 
+ para pieles sensibles\, hecho con mis manos. 🤎\n\nKarité y coco para
+  suavizar. Arrurruz y caolín para la humedad. Sin aluminio\, sin bicarb
+ onato y sin fragancia sintética. 🌿\n\nNo es antitranspirante: vas a 
+ sudar\, y está bien. 😉\n\nComenta ALL DAY y te paso el enlace. 💌\
+ n\n#sano #skincarenatural #nontoxic #hechoamano #autocuidado\n
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Publicar Carrusel: 7 ingredientes cero misterio
+DESCRIPTION:Publicar Carrusel: mi desodorante all day
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
