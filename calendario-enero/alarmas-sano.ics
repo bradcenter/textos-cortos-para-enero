@@ -20,6 +20,58 @@ TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:sano-2026-12-25@sano
+DTSTAMP:20261223T000000Z
+DTSTART:20261225T100000
+DURATION:PT30M
+SUMMARY:🌿 Publicar Reel: de mi familia a la tuya
+DESCRIPTION:Carpeta: dic-25-Vie-de-mi-familia-a-la-tuya\n\nPor ellos empe
+ zó Sano. 🤎\n\nMi mayor orgullo no viene en un frasco: se ríe conmig
+ o mientras trabajo. 🥹\n\nDe mi familia a la tuya\, feliz Navidad. 
+ 🎄❤️\n\n¿Con quién la celebras tú? 👇🏼\n\n#sano #skincaren
+ atural #nontoxic #hechoamano #autocuidado\n
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Publicar Reel: de mi familia a la tuya
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sano-2026-12-26@sano
+DTSTAMP:20261223T000000Z
+DTSTART:20261226T100000
+DURATION:PT30M
+SUMMARY:🌿 Publicar Carrusel: que cancion de rawayana es tu sano
+DESCRIPTION:Carpeta: dic-26-Sáb-que-cancion-de-rawayana-es-tu-sano\n\n¿
+ Qué canción de Rawayana es tu Sano? 🎶🇻🇪\n\nYo soy All Day: de
+  sol a sol\, sin aluminio y sin bicarbonato. ☀️😂\n\n¿Y tú cuál
+  eres? Te leo. 👇🏼 Y mándaselo a tu pana que se sabe todas. 💌\n
+ \n#rawayana #venezolanosenelmundo\n\n#sano #skincarenatural #nontoxic #h
+ echoamano #autocuidado\n
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Publicar Carrusel: que cancion de rawayana es tu sano
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sano-2026-12-27@sano
+DTSTAMP:20261223T000000Z
+DTSTART:20261227T100000
+DURATION:PT30M
+SUMMARY:🌿 Publicar Reel: de mis manos a tu casa
+DESCRIPTION:Carpeta: dic-27-Dom-de-mis-manos-a-tu-casa\n\nDe mis manos a 
+ tu casa. 🏡\n\nCada bolsita lleva algo hecho a mano\, con el mismo cui
+ dado que pongo en lo que hago para los míos. 🤎\n\nGracias por recibi
+ rme. ¿Qué fue lo último que te llegó de Sano? 👇🏼\n\n#sano #ski
+ ncarenatural #nontoxic #hechoamano #autocuidado\n
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Publicar Reel: de mis manos a tu casa
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:sano-2026-12-29@sano
 DTSTAMP:20261223T000000Z
 DTSTART:20261229T100000
@@ -159,6 +211,22 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Publicar Frase con foto: me cuidaba como quien corrige un err
  or
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sano-2027-01-08@sano
+DTSTAMP:20261223T000000Z
+DTSTART:20270108T183000
+DURATION:PT30M
+SUMMARY:🌿 Publicar Carrusel: lo que hago con mis manos
+DESCRIPTION:Carpeta: ene-08-Vie-lo-que-hago-con-mis-manos\n\nTodo esto sa
+ le de mis manos. 🙌🏼🌿\n\nLo hago para ti como lo hago para los m
+ íos. ❤️\n\n¿Cuál es tu favorito? 💜☀️🌿🍂✨\n\n#sano #
+ skincarenatural #nontoxic #hechoamano #autocuidado\n
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Publicar Carrusel: lo que hago con mis manos
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
