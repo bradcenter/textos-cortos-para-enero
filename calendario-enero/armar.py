@@ -45,6 +45,7 @@ for d,t,n,f,c in P:
     F=fecha(d);w=dias[F.weekday()];x=D/f"{'dic' if d<1 else 'ene'}-{F.day:02d}-{w}-{n}";x.mkdir(parents=True);usadas|=set(f)
     for i,a in enumerate(f,1): shutil.copy(a,x/f"{i:02d}{a.suffix}")
     (x/'texto.txt').write_text(c+'\n\n'+H+'\n',encoding='utf-8');filas.append((d,w,t,n,f,x))
+shutil.copytree(R/'historias',D/'Stories',ignore=shutil.ignore_patterns('fuente'))
 E=D/'Extras-para-historias';C=D/'Extras-revisar-antes';E.mkdir();C.mkdir()
 for a in g('frases/*.png'):
     if a not in usadas: shutil.copy(a,(C if a.stem in('historia-04',) else E)/a.name)
