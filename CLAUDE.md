@@ -16,5 +16,5 @@
 - Le faltó que lo guardaran, lo compartieran y siguieran la cuenta: cerrar cada carrusel con una sola invitación clara.
 - Las cifras son de Ori y no se escriben aquí, porque el repositorio es público.
 
-- Estilo que Ori prefiere para postales: elegante y fino, como su postal impresa. Foto a pagina completa, logo crema abajo a la izquierda con "Clean beauty · Handmade" y "Happy Holidays" en letra Allura a la derecha. No usar estilo de cuaderno, sellos ni bordes de correo en postales. Plantilla: `postal-navidad/fuente/exportar.js`.
+- Postales: Ori pidio un estilo boho elegante: papel crema, foto en arco, flores secas, terracota y oliva. No usar cuaderno, sellos ni la foto a pagina completa con degradado oscuro. Plantilla: `postal-navidad/fuente/boho.js`.
 - No cambiar el color de las fotos de Ori: sin filtros. Solo una sombra suave donde va el texto.
