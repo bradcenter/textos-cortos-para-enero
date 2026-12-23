@@ -1,0 +1,53 @@
+<!doctype html><meta charset=utf-8><style>
+@font-face{font-family:C;src:url(cormorant-garamond-latin-500-normal.woff2)}
+@font-face{font-family:C;font-style:italic;src:url(cormorant-garamond-latin-500-italic.woff2)}
+*{box-sizing:border-box;margin:0}body{width:1080px;height:1350px;overflow:hidden}
+.s{display:none;position:absolute;inset:0;overflow:hidden;font-family:C}.s.on{display:block}
+h1{font-weight:500;font-size:148px;line-height:1.0;letter-spacing:-.02em;position:absolute;left:84px;width:912px}
+p{font:400 38px/1.4 Inter;position:absolute;left:88px}
+.w{display:inline-block;animation:up 1.1s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--d)*1s)}
+@keyframes up{from{opacity:0;transform:translateY(46px)}}
+.f{animation:fade 1.1s ease both;animation-delay:calc(var(--d)*1s)}@keyframes fade{from{opacity:0}}
+svg{position:absolute;overflow:visible}
+.l{fill:none;stroke-width:5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1 1;animation:draw 1.6s ease-in-out both;animation-delay:calc(var(--d)*1s)}
+@keyframes draw{from{stroke-dashoffset:1;opacity:0}3%{opacity:1}to{stroke-dashoffset:0}}
+.sway{animation:sway 6s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 100%}
+@keyframes sway{0%,100%{transform:rotate(-1.6deg)}50%{transform:rotate(1.8deg)}}
+.dot{transform-box:fill-box;transform-origin:center;animation:pop .6s cubic-bezier(.2,.8,.3,1) both;animation-delay:calc(var(--d)*1s)}@keyframes pop{from{transform:scale(0)}}
+.leaf{transform-box:fill-box;animation:pop .9s cubic-bezier(.2,.8,.3,1) both;animation-delay:calc(var(--d)*1s)}
+</style>
+<div class=s style="background:#F9F2E4;color:#5B4C3C">
+ <svg width=1080 height=1350 viewBox="0 0 1080 1350"><defs><clipPath id=a><path d="M560 1350V910a218 218 0 0 1 436 0V1350Z"/></clipPath></defs>
+ <g clip-path=url(#a)><rect x=560 y=680 width=436 height=670 fill=#DACFBA /><circle cx=778 cy=1010 r=120 fill=#C4A276 style="animation:sun 3.6s cubic-bezier(.3,.6,.2,1) both"/><path d="M500 1190Q680 1090 830 1170T1080 1140V1350H500Z" fill=#83846E /><path d="M500 1270Q700 1190 1080 1262V1350H500Z" fill=#5B5945 /></g></svg>
+ <style>@keyframes sun{from{transform:translateY(210px)}}@keyframes sl{0%,100%{transform:none}50%{transform:translateX(16px)}}</style>
+ <h1 style="top:92px;font-size:166px">Este enero no tienes que <i style="color:#876D53">cambiar.</i></h1>
+ <p style="top:1212px;color:#6D5741">Desliza <span style="display:inline-block;animation:sl 2s ease-in-out infinite">→</span></p></div>
+<div class=s style="background:#C6A291;color:#3d3226">
+ <h1 style="top:92px"><span class=w style="--d:.1">Solo vuelve</span> <span class=w style="--d:.3">a ti.</span></h1>
+ <svg id=days width=1080 height=1350 viewBox="0 0 1080 1350"></svg>
+ <h1 class=w style="--d:2.6;top:1130px;font-size:104px;font-style:italic">Un día a la vez.</h1></div>
+<div class=s style="background:#4A4B39;color:#F9F2E4">
+ <h1 style="top:92px;font-size:132px"><span class=w style="--d:.1">Empieza con</span> <i class=w style="--d:.3">algo simple.</i></h1>
+ <svg width=1080 height=1350 viewBox="0 0 1080 1350" stroke=#DACFBA>
+ <g transform="translate(88 500)"><path class=l pathLength=1 style="--d:.7" d="M22 58H158Q180 58 180 80V132Q180 154 158 154H22Q0 154 0 132V80Q0 58 22 58ZM36 86H144V126H36Z"/></g>
+ <g transform="translate(88 752)"><path class=l pathLength=1 style="--d:1.4" d="M14 20H166V60H14ZM24 60V150Q24 170 44 170H136Q156 170 156 150V60"/></g>
+ <g transform="translate(88 1004)"><path class=l pathLength=1 style="--d:2.1" d="M46 190V104Q46 84 68 78V60H112V78Q134 84 134 104V190ZM76 60V24Q76 0 90 0Q104 0 104 24V60M90 78V160"/></g></svg>
+ <div id=it></div></div>
+<div class=s style="background:#DACFBA;color:#5B4C3C">
+ <svg width=1080 height=1350 viewBox="0 0 1080 1350"><g class=sway id=br></g></svg>
+ <h1 style="top:92px"><span class=w style="--d:.1">Hecho a mano,</span> <i class=w style="--d:.4">sin prisa.</i></h1>
+ <p class=f style="--d:2.2;top:1106px;width:500px;color:#5B4C3C">Con ingredientes naturales, para que cuidarte también se sienta como una pausa.</p></div>
+<div class=s style="background:#5B4C3C;color:#F9F2E4">
+ <h1 style="top:92px;font-size:172px;line-height:1.04"><span class=w style="--d:.2">Yo me elijo,</span><br><span class=w style="--d:1.0">yo me cuido,</span><br><i class=w style="--d:1.8;color:#DACFBA">yo sano.</i></h1>
+ <img class=f src=logo-crema.png style="--d:2.7;position:absolute;left:88px;bottom:96px;height:250px">
+ <p class=f style="--d:3;left:auto;right:88px;bottom:96px;text-align:right;color:#DACFBA">Guárdalo para volver a él.<br>@sano.nontoxic</p></div>
+<script>
+let h='';for(let i=0;i<31;i++){let c=i%7,r=i/7|0;h+=`<circle cx=${134+c*135} cy=${520+r*122} r=38 fill=none stroke=#5B4C3C stroke-width=3 opacity=.55 /><circle class=dot style="--d:${.6+i*.07}" cx=${134+c*135} cy=${520+r*122} r=38 fill=#F9F2E4 />`}days.innerHTML=h;
+it.innerHTML=[['Pure Root','Jabón sin fragancia'],['Soft Root','Crema de sebo sin fragancia'],['Sano Glow','Sérum facial de aceites']].map((x,i)=>`<div class=w style="--d:${1+i*.7};position:absolute;left:340px;top:${530+i*252}px"><div style="font-size:78px;line-height:1">${x[0]}</div><div style="font:400 36px/1.4 Inter;color:#DACFBA;margin-top:8px">${x[1]}</div></div>`).join('');
+// rama: tallo curvo y hojas
+let P=t=>[800+70*Math.sin(t*2.6),1390-t*880];let g='<path class=l pathLength=1 style="--d:.3;animation-duration:2.2s" stroke=#5B5945 d="M'+Array.from({length:41},(_,i)=>P(i/40).join(' ')).join('L')+'"/>';
+for(let i=0;i<13;i++){let t=.2+i*.064,[x,y]=P(t),L=i%2?1:-1,z=190-i*8,a=L*(58-i*1.6);g+=`<g transform="translate(${x} ${y}) rotate(${a})"><path class=leaf style="--d:${.7+i*.13};transform-origin:50% 100%" fill=${['#83846E','#706C55','#5B5945'][i%3]} d="M0 0C-${z*.24} -${z*.35} -${z*.2} -${z*.8} 0 -${z}C${z*.2} -${z*.8} ${z*.24} -${z*.35} 0 0Z"/></g>`}
+br.innerHTML=g;
+document.querySelectorAll('.s')[+location.hash.slice(1)].classList.add('on');
+window.seek=t=>document.getAnimations().forEach(a=>{a.pause();a.currentTime=t})
+</script>

@@ -1,0 +1,5 @@
+const {chromium}=require('playwright'),{spawn}=require('child_process');const test=process.argv[2]=='t';
+(async()=>{const b=await chromium.launch();await Promise.all([0,1,2,3,4].map(async n=>{const p=await b.newPage({viewport:{width:1080,height:1350}});await p.goto('file://'+__dirname+'/laminas.html#'+n);await p.evaluate(()=>document.fonts.ready);
+if(test){for(const t of [0,1500,5500]){await p.evaluate(t=>seek(t),t);await p.screenshot({path:`${__dirname}/t${n}_${t}.png`})}return}
+const o=__dirname+'/../lamina-'+(n+1)+'.mp4';const f=spawn('ffmpeg',['-y','-loglevel','error','-f','image2pipe','-framerate','30','-c:v','mjpeg','-i','-','-vf','scale=out_color_matrix=bt709:out_range=tv,format=yuv420p','-c:v','libx264','-crf','16','-preset','medium','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-movflags','+faststart',o],{stdio:['pipe','inherit','inherit']});
+for(let i=0;i<180;i++){await p.evaluate(t=>seek(t),i*1000/30);const d=await p.screenshot({type:'jpeg',quality:97});if(!f.stdin.write(d))await new Promise(r=>f.stdin.once('drain',r))}f.stdin.end();await new Promise(r=>f.on('close',r))}));await b.close()})()
