@@ -1,0 +1,18 @@
+// Exporta las frases como PNG 1080x1350. Uso: node frases/fuente/frases.js
+const {chromium}=require('playwright'),fs=require('fs'),path=require('path');
+const src=path.join(__dirname,'../../carrusel-enero/fuente'),b64=f=>fs.readFileSync(path.join(src,f)).toString('base64');
+const C={crema:['#F9F2E4','#5B4C3C','#876D53'],rosa:['#C6A291','#3d3226','#3d3226'],oliva:['#4A4B39','#F9F2E4','#DACFBA'],beige:['#DACFBA','#5B4C3C','#5B4C3C'],cafe:['#5B4C3C','#F9F2E4','#DACFBA'],navy:['#32425B','#F9F2E4','#DACFBA']};
+// [color, frase, remate en cursiva, dibujo]
+const F=[['crema','Hoy no hay prisa.','Hoy hay pausa.','sol'],['oliva','Cuidarte también cuenta','como hacer algo.','rama'],['rosa','Lo simple','también cuida.','piedras'],['beige','No tienes que poder con todo.','Con poquito basta.','rama'],['cafe','Tu piel también es','tu casa.','arcos'],['navy','Descansar no es','perder el tiempo.','luna'],['crema','Háblate bonito.','Te estás escuchando.','arcos'],['rosa','Volver a ti:','nunca es tarde.','sol'],['oliva','Cinco minutos para ti','también son un ritual.','luna'],['beige','Menos cosas.','Más conscientes.','piedras'],['crema','Lo hecho a mano lleva tiempo.','Tú también.','rama'],['cafe','Yo me elijo','hasta en los días difíciles.','sol']];
+function art(k,bg,dark){const a=dark?'#DACFBA':'#5B5945',b=dark?'#83846E':'#83846E',c=bg=='#C6A291'?'#F9F2E4':'#C4A276';
+ if(k=='sol')return `<circle cx=790 cy=1180 r=250 fill=${c} /><path d="M420 1350Q640 1130 850 1220Q980 1260 1080 1215V1350Z" fill=${b} />`;
+ if(k=='luna')return `<path d="M860 760A230 230 0 1 0 990 1130A190 190 0 1 1 860 760Z" fill=${c} />`;
+ if(k=='arcos')return [300,220,140].map((r,i)=>`<path d="M${720-r} 1350V${1060}a${r} ${r} 0 0 1 ${2*r} 0V1350Z" fill=${[b,c,bg][i]} />`).join('');
+ if(k=='piedras')return `<ellipse cx=770 cy=1235 rx=235 ry=80 fill=#5B5945 /><ellipse cx=785 cy=1095 rx=170 ry=64 fill=#83846E /><ellipse cx=765 cy=985 rx=108 ry=48 fill=#F9F2E4 />`;
+ const P=t=>[800+60*Math.sin(t*2.6),1390-t*640];let g=`<path d="M${Array.from({length:41},(_,i)=>P(i/40).join(' ')).join('L')}" fill=none stroke=${a} stroke-width=5 />`;
+ for(let i=0;i<9;i++){const[x,y]=P(.24+i*.092),z=170-i*9;g+=`<path transform="translate(${x} ${y}) rotate(${(i%2?1:-1)*(58-i*2)})" fill=${[b,a,'#706C55'][i%3]} d="M0 0C-${z*.24} -${z*.35} -${z*.2} -${z*.8} 0 -${z}C${z*.2} -${z*.8} ${z*.24} -${z*.35} 0 0Z"/>`}return g}
+(async()=>{const b=await chromium.launch(),p=await b.newPage({viewport:{width:1080,height:1350}});
+for(let i=0;i<F.length;i++){const[c,t,r,k]=F[i],[bg,ink,ac]=C[c],dark=['oliva','cafe','navy'].includes(c),out=path.join(__dirname,`../frase-${String(i+1).padStart(2,'0')}.png`);
+const L=`background:url(data:image/png;base64,${b64(dark?'logo-crema.png':'logo-cafe.png')}) 0 0/contain no-repeat`;
+await p.setContent(`<meta charset=utf-8><style>@font-face{font-family:C;src:url(data:font/woff2;base64,${b64('cormorant-garamond-latin-500-normal.woff2')})}@font-face{font-family:C;font-style:italic;src:url(data:font/woff2;base64,${b64('cormorant-garamond-latin-500-italic.woff2')})}body{margin:0;width:1080px;height:1350px;background:${bg};color:${ink};overflow:hidden}h1{font:500 148px/1 C;letter-spacing:-.02em;margin:0;position:absolute;left:84px;top:92px;width:912px;text-wrap:balance}i{display:block;color:${ac}}svg{position:absolute;inset:0}.l{position:absolute;left:88px;bottom:88px;width:140px;height:152px;${L}}</style><svg width=1080 height=1350>${art(k,bg,dark)}</svg><h1>${t}<i>${r}</i></h1><div class=l></div>`);
+await p.evaluate(()=>document.fonts.ready);await p.screenshot({path:out})}await b.close()})();

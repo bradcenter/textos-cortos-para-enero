@@ -21,6 +21,10 @@ Los textos y animaciones están en `carrusel-enero/fuente/laminas.html`. Requier
 
 Los títulos usan Cormorant Garamond como reemplazo de Ivyora Text.
 
+## Frases
+
+En `frases/`: doce imágenes (1080x1350) para los días sin contenido. Se editan y exportan con `node frases/fuente/frases.js`.
+
 ## Corto 1: "Yo me elijo" (guion, sin generar)
 
 Vertical, unos 14 segundos, voz femenina en español:
