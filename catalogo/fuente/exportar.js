@@ -31,11 +31,11 @@ pg(f('r-cajas',0,0,1080,620,'50% 62%')+t(72,672,936,`<div style="display:flex;ju
 pg(f('r-lavender-peace',0,0,530,1150,'62% 50%')+f('r-harvest',550,0,530,1150,'50% 36%')+t(72,1184,430,`<h3>Lavender Peace</h3><p style="font-size:24px">El de todos los días</p>`)+t(550,1184,458,`<h3>Harvest Hearth</h3><p style="font-size:24px">Solo en temporada</p>`));
 // 7-8 cara
 pg(f('r-glow',0,0,1080,1130,'50% 100%')+t(72,72,900,'<h1>Cara</h1>')+t(72,1166,936,pd('Sano Glow','Sérum de jojoba, argán, marula y rosa mosqueta.','$29.99')),'#1d130d','#F9F2E4',0);
+pg(f('r-duo',0,0,1080,900,'50% 60%')+t(72,956,444,pd('Soft Root','Crema para la cara con tallow y karité, sin ningún aroma. Para la piel más delicada.','$24.99'))+t(564,956,444,pd('Lavender Soul','Crema para la cara con tallow, karité y lavanda. Para cerrar el día.','$24.99')),'#3D3226','#F9F2E4');
 pg(f('r-soul',0,0,600,980,'50% 48%')+t(660,500,348,pd('Soul Morning','Crema con café recién molido, tallow y jojoba. La de la mañana.','$29.99'))+f('r-rose',660,880,420,518,'50% 62%')+t(72,1080,528,pd('Dream Rose','Bálsamo de noche con bakuchiol, para antes de dormir.','$37.99','2 oz')),'#DACFBA');
-// 9-11 cuerpo
-pg(full('r-crema','50% 50%')+sh('#14100ecc,#14100e00 32%')+t(72,72,900,'<h1>Cuerpo</h1>'),'#3D3226','#F9F2E4');
-pg(f('r-duo',0,0,1080,900,'50% 60%')+t(72,956,444,pd('Soft Root','Tallow y karité, sin ningún aroma. Para bebés y para la piel que se queja de todo.','$24.99'))+t(564,956,444,pd('Lavender Soul','La misma base, con lavanda seca. Para cara, manos y donde la piel lo pida.','$24.99')),'#3D3226','#F9F2E4');
-pg(f('r-golden',0,0,530,1000,'50% 60%')+f('r-vanilla',550,0,530,1000,'78% 60%')+t(72,1050,410,pd('Golden Hour','Calabaza, naranja dulce, clavo y vainilla.','$36.99','8 oz'))+t(550,1050,458,pd('Vanilla Dreams','Mantequilla corporal con cacao, vainilla y canela.','$39.99','8 oz')));
+// 10-11 cuerpo
+pg(f('r-manos-vanilla',0,0,1080,1130,'50% 60%')+sh('#1d130db3,#1d130d00 34%')+t(72,72,900,'<h1>Cuerpo</h1>')+t(72,1166,936,pd('Vanilla Dreams','Mantequilla corporal con cacao, vainilla y canela.','$39.99','8 oz')),'#3D3226','#F9F2E4',0);
+pg(f('t02-1',0,0,1080,1000,'50% 50%')+t(72,1056,936,pd('Golden Hour','Mantequilla corporal con calabaza, naranja dulce, clavo y vainilla.','$36.99','8 oz')));
 // 12 cuidar
 pg(f('r-rash',0,0,1080,960,'50% 46%')+t(72,1010,290,pd('Rash Calm','Caléndula, karité y zinc. La de mi hija y mi sobrina.','$27.99'),'font-size:24px')+t(395,1010,290,pd('Rescue Balm','Árnica, karité y ricino. Para tener a mano.','$26.00','2 oz'))+t(718,1010,290,pd('Deep Breath','Mentol, eucalipto y lavanda.','$19.99','2 oz')),'#84959D;font-size:24px','#241F1A');
 // 13 violin
@@ -49,7 +49,7 @@ pg(f('r-regalo',0,0,1080,640,'50% 66%')+t(72,690,936,`<h1 style="font-size:104px
 // 17 precios
 const L=(h,a)=>`<h3 style="margin:28px 0 8px;font-size:32px">${h}</h3>`+a.map(([n,p])=>`<div style="display:flex;justify-content:space-between;border-top:1px solid #F9F2E455;padding:4px 0;font-size:23px"><span>${n}</span><span>${p}</span></div>`).join('');
 pg(t(72,72,936,`<h1 style="font-size:104px">Precios</h1>`)
-+t(72,196,444,L('Jabones, 4 oz',ja.map(([n])=>[n,'$6.99']))+L('Cara',[['Soul Morning','$29.99'],['Sano Glow','$29.99'],['Dream Rose, 2 oz','$37.99']])+L('Cuerpo',[['Lavender Soul','$24.99'],['Soft Root','$24.99'],['Golden Hour, 8 oz','$36.99'],['Vanilla Dreams, 8 oz','$39.99'],['All Day, desodorante','$11.99']]))
++t(72,196,444,L('Jabones, 4 oz',ja.map(([n])=>[n,'$6.99']))+L('Cara',[['Soft Root','$24.99'],['Lavender Soul','$24.99'],['Soul Morning','$29.99'],['Sano Glow','$29.99'],['Dream Rose, 2 oz','$37.99']])+L('Cuerpo',[['Vanilla Dreams, 8 oz','$39.99'],['Golden Hour, 8 oz','$36.99'],['All Day, desodorante','$11.99']]))
 +t(564,196,444,L('Para cuidar',[['Rash Calm','$27.99'],['Rescue Balm, 2 oz','$26.00'],['Deep Breath, 2 oz','$19.99']])+L('Cabello',[['Shampoo sólido','$17.99'],['Los tres shampoos','$47.99'],['Moonlight Reset','$35.99'],['Rosemary & Nettle','$35.00']])+L('Color y vela',[['Terra Duo','$34.99'],['Rootlight, 4 oz','$26.99']])+L('Regalos',[['Ritual Sano','$49.99'],['Ritual Completo','$54.99'],['Completo sin aroma','$54.99'],['Mini Trio','$35.99'],['Baby Bundle','$54.99'],['Gift card','$25 a $100']]))
 +t(72,1244,936,`<p style="font-size:20px">En dólares, diciembre de 2026. Agotados por ahora: Clay Balance, Golden Hearth, Spring Hearth y Rosemary Root.</p>`),'#5B4C3C','#F9F2E4');
 // 18 pedir

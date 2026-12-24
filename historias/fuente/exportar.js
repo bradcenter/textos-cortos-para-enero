@@ -21,7 +21,7 @@ const S6=()=>`<style>body{background:${BE} radial-gradient(rgba(91,76,60,.16) 2p
 const T={
 '1-nochebuena':[F('bolsitas','Feliz<br>Nochebuena 🎄','Hoy el corazón está en varios<br>países a la vez.'),Q('En mi mesa<br>no puede<br>faltar…<br>'+dib('hallaca',420),OL,CR,150),Q('¿A quién<br>tienes lejos<br>hoy? ❤️',RO,OS,150)],
 '2-conoceme':[F('ori-frasco','Hola, soy Ori 🤎','Hago Sano con mis manos.','center 25%'),Q('Empecé<br>cuidando a<br>los míos.<br><br>Hoy cuido a<br>muchas<br>familias. 🥹',CR,OS,132),P('ori-panuelo','Pregúntame lo que quieras','center 20%')],
-'3-detras-de-sano':[P('crema-batida','¿Qué estoy batiendo? 👀'),F('lavanda','Crema con<br>lavanda 💜','La decoro una por una.'),Q('¿Cuánto<br>te gusta<br>este olor? 💜',CA,CR,150)],
+'3-detras-de-sano':[P('crema-batida','¿Qué estoy batiendo? 👀'),F('lavanda','Lavender Soul 💜','Mi cremita de la cara, con lavanda.'),Q('¿Cuánto<br>te gusta<br>este olor? 💜',CA,CR,150)],
 '4-mama-y-marca':[F('ori-lado','Maternando y creando.','Las dos cosas me hacen yo. ✨','center 40%'),Q('¿Tus hijos<br>también son<br>tu equipo de<br>trabajo? 😂',BE,OS,140),Q('¿Qué quieres<br>que tus hijos<br>recuerden<br>de ti? 🤎',OL,CR,136)],
 '6-concierto':[F('concierto-ori','Mi pinta para<br>ver a Rawayana 🇻🇪','Pañuelo tricolor incluido.','center'),F('concierto-brazo','¿Cantas a<br>todo pulmón? 🎤','','center'),S6()],
 '5-tu-sano':[D('¿Cuál eres<br>hoy?',['turmeric','Quiero brillar'],['lavender','Quiero calma']),D('¿Y para<br>tu piel?',['soul-hojas','Crema'],['sano-glow','Sérum']),Q('Cuéntame qué<br>necesita tu piel<br>y te digo<br>por dónde<br>empezar 🌿',RO,OS,120)]};

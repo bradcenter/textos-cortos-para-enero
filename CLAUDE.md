@@ -37,3 +37,5 @@
 - `imprimibles/`: diario de piel, etiquetas y tarjeta del kit "Una cita conmigo" (Rootlight, Lavender Peace, Lavender Soul). Plantilla `imprimibles/fuente/exportar.js`.
 - Catalogo rehecho como lookbook: fotos reales de Ori a pagina completa (no las de estudio de la tienda), Gilda Display + Jost, paginas de color de marca, pocas palabras. Eso es lo que Ori llama "hecho por un disenador y no por AI".
 - Tarjetas y etiquetas: como la postal de Navidad, foto real llenando la pieza, letra Allura y lineas finas; lo de escribir va en papel claro.
+- NO usar la foto del frasco viejo con lavanda en la mano (`lavanda.jpg`, envase viejo) ni la de Golden Hour con etiqueta vieja.
+- Soft Root y Lavender Soul son para la CARA. Vanilla Dreams es para el CUERPO.
