@@ -39,3 +39,5 @@
 - Tarjetas y etiquetas: como la postal de Navidad, foto real llenando la pieza, letra Allura y lineas finas; lo de escribir va en papel claro.
 - NO usar la foto del frasco viejo con lavanda en la mano (`lavanda.jpg`, envase viejo) ni la de Golden Hour con etiqueta vieja.
 - Soft Root y Lavender Soul son para la CARA. Vanilla Dreams es para el CUERPO.
+- Contactos del catálogo (papá en Venezuela, hermana en Panamá): están en `catalogo/fuente/contactos.local.json`, fuera de GitHub. El PDF con teléfonos tampoco se sube; se copia de su `catalogo-sano-precios.pdf` en Drive si falta.
+- Fotos nuevas de Ori: carpeta de Drive "Sano - Fotos nuevas".

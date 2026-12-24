@@ -1,3 +1,4 @@
 node_modules/
 .env*
 t[0-9]_*.png
+*.local.json
