@@ -23,3 +23,4 @@
 - SIEMPRE usar los colores de la marca: crema #F9F2E4, beige #DACFBA, cafe #5B4C3C, cafe del logo #6D5741, cafe medio #876D53, rosa polvo #C6A291, oliva #5B5945, oliva oscuro #4A4B39, salvia #83846E, navy #32425B, azul polvo #84959D, tan #C4A276.
 - Hallaca NO es tamal: no usar el emoji de tamal. Usar el dibujo de hallaca de `notas-lavate-las-manos/fuente/exportar.js` (hoja de platano y pabilo). El pan de jamon tampoco es una baguette.
 - A Ori le encantan las ilustraciones de sus productos (jabones con burbujas y frascos, con el logo original). Estan en `ilustraciones-sano/` con fondo transparente: usarlas en carruseles en vez de emojis.
+- Caricatura de Ori: `ilustraciones-sano/ori-caricatura.png` (sin fondo), se genera con `fuente/ori.js`. Usarla en carruseles comicos y tipo Notas.
