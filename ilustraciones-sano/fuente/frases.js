@@ -19,6 +19,8 @@ const ar=(f,x,y,w,h)=>`<image href="data:image/png;base64,${b('marca/'+f)}" x=${
 const viol=(x,y,k,r=20)=>`<g transform="translate(${x} ${y}) rotate(${r}) scale(${k})"><path d="M-6 -150H6V-40H-6Z" fill="#3D2A20"/><path d="M-10 -168Q0 -186 10 -168L8 -146H-8Z" fill="#5B3826"/><path d="M-18 -158H18M-16 -148H16" stroke="#3D2A20" stroke-width=6 stroke-linecap=round /><path d="M0 -70C34 -72 44 -40 34 -14C26 4 30 12 42 28C58 56 38 92 0 92S-58 56 -42 28C-30 12 -26 4 -34 -14C-44 -40 -34 -72 0 -70Z" fill="#B5683A"/><path d="M0 -60C24 -61 34 -38 25 -14C18 6 22 16 33 32C45 56 30 80 0 80" fill=none stroke="#D9935E" stroke-width=6 stroke-linecap=round /><path d="M-6 -66H6V20H-6Z" fill="#3D2A20"/><path d="M-20 0q-8 12 0 24M20 0q8 12 0 24" stroke="#3D2A20" stroke-width=5 fill=none stroke-linecap=round /><path d="M-14 40H14M-3 20V66M3 20V66" stroke="#F9F2E4" stroke-width=3 /></g>`;
 const mini=(x,y,k)=>viol(x,y+4,k*.36);
 const N={
+'chama-piel-bellisima':et('#C6A291','#4A3A2D',CR,est,'Chama, tienes','la piel bellísima',46),
+'piel-hermosa':et('#5B5945',CR,'#C6A291',cor,'Me encanta,','qué piel hermosa',46),
 'adios-violin':et('#C2705F',CR,CR,mini,'¡Adiós,','violín!'),
 'violinua-rescatada':et(CA,CR,'#C6A291',cor,'Violinúa','rescatada'),
 'violin-con-all-day':s(430,400,`${viol(120,226,1.35,-24)}${L('M22 96Q6 78 20 60T14 24M60 66Q46 50 58 34','#83846E',8)}${L('M208 96l26 -26M222 128l34 -10M190 66l8 -30','#C2705F',8)}<image href="data:image/png;base64,${b('ilustraciones-sano/all-day.png')}" x=134 y=130 width=350 height=269 />`),

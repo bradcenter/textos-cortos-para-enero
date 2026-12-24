@@ -23,13 +23,12 @@
 - SIEMPRE usar los colores de la marca: crema #F9F2E4, beige #DACFBA, cafe #5B4C3C, cafe del logo #6D5741, cafe medio #876D53, rosa polvo #C6A291, oliva #5B5945, oliva oscuro #4A4B39, salvia #83846E, navy #32425B, azul polvo #84959D, tan #C4A276.
 - Hallaca NO es tamal: no usar el emoji de tamal. Usar el dibujo de hallaca de `notas-lavate-las-manos/fuente/exportar.js` (hoja de platano y pabilo). El pan de jamon tampoco es una baguette.
 - A Ori le encantan las ilustraciones de sus productos (jabones con burbujas y frascos, con el logo original). Estan en `ilustraciones-sano/` con fondo transparente: usarlas en carruseles en vez de emojis.
-- Caricatura de Ori: `ilustraciones-sano/ori-caricatura.png` (sin fondo), se genera con `fuente/ori.js`. Usarla en carruseles comicos y tipo Notas.
 - La primera caricatura no se parecia (lo dijo su hija). La cara actual esta medida sobre `ori-panuelo.jpg`: no volver a una cara generica.
 - Imagenes para el telefono: JPG de 1080 px de ancho, sRGB, `yuvj420p` (4:2:0), baseline. En `yuvj444p` a 2160 px Instagram respondio "Could not open photo".
 - `para-telefono/`: todo el calendario en JPG para subir desde el iPhone, nombrado por fecha (`dic26-1.jpg`, `ene04-historia-1.jpg`). Se rehace con `calendario-enero/telefono.py`. Nunca usar el emoji de tamal ni el de baguette: van los dibujos de `notas-lavate-las-manos`.
 - El humor venezolano en formato Notas es lo que mas le gusta a Ori (`notas-lavate-las-manos`, `notas-piel-seca`): frases reales de familia, remate corto, dibujo propio.
 - Ori prefiere su cara REAL en foto: a su gente le gusta. No usar su caricatura salvo que la pida. Dibujos solo para productos y detalles: `ilustraciones-sano/` y `ilustraciones-sano/detalles/` (stickers con borde crema).
 - Estilo favorito de sticker: etiqueta ovalada con borde fino, dos lineas y un detalle a cada lado (`ilustraciones-sano/frases/`, generador `fuente/frases.js`).
-- Frases de Ori: "Adios, violin" y "soy una violinua rescatada" (violin = mal olor de axilas; se usan para el desodorante All Day), "Mija, echate cremita".
+- Frases de Ori: "Adios, violin" y "soy una violinua rescatada" (violin = mal olor de axilas; se usan para el desodorante All Day), "Mija, echate cremita", "Chama, tienes la piel bellisima, me encanta, tienes la piel hermosa".
 - Logos originales en `marca/`: mantra "Yo me elijo, yo me cuido, yo sano", sello Non Toxic / Pure Healing y logo completo. No redibujarlos.
 - `merch/`: maquetas de franela, totes, taza, gorra y hoja de stickers. Son ideas, no productos a la venta.
