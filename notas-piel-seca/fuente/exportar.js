@@ -14,7 +14,7 @@ const chola=s(200,290,`<path d="M100 12C156 12 180 62 172 120C166 160 160 190 16
 const viento=s(120,150,'<g fill="none" stroke="#F9F2E4" stroke-width=9 stroke-linecap=round><path d="M20 30H104M4 74H92M30 118H100"/></g>','position:absolute;left:-125px;top:74px');
 const cor='<path d="M0 26C-34 4 -20 -24 0 -6C20 -24 34 4 0 26Z" fill="#F9F2E4"/>',pote=`<div style="position:relative">${im('lavender-soul',420,'margin:0 -80px -20px 0')}${s(200,90,`<g transform="translate(60 56)">${cor}</g><g transform="translate(126 34) scale(.7)">${cor}</g>`,'position:absolute;left:100px;top:-86px')}</div>`;
 const N=[
-`<style>body{background:${R}}</style>${im('ori-caricatura',640,'position:absolute;left:220px;top:556px')}${nota(36,'<h1 style="font-size:71px;letter-spacing:-2.6px">7 cosas que dice una<br>mamá venezolana<br>cuando te ve la piel seca</h1><p>(con amor, pero sin anestesia)</p>')}`,
+`<style>body{background:${R} url(data:image/jpeg;base64,${fs.readFileSync(path.join(__dirname,'../../carruseles-estilos/fuente/fotos/ori-panuelo.jpg')).toString('base64')}) 0 470px/1080px auto no-repeat}</style>${im('vanilla-dreams',400,'position:absolute;left:735px;top:835px')}${im('luna-sage',330,'position:absolute;left:660px;top:1100px')}${nota(36,'<h1 style="font-size:71px;letter-spacing:-2.6px">7 cosas que dice una<br>mamá venezolana<br>cuando te ve la piel seca</h1><p>(con amor, pero sin anestesia)</p>')}`,
 color(C,1,'«Mija, pareces una polvorosa»',polvorosa,['Buenos días para ti también, mamá.']),
 color(V,2,'«Tú no estás tomando agua»',vaso,['Gripe, despecho o piel seca.','Tú cuéntale lo que sea. Es que no tomas agua.']),
 color(A,3,'«Eso es ese teléfono»',tel,['La ciencia no lo ha comprobado.','Ella sí.']),
