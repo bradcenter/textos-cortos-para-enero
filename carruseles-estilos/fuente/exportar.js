@@ -85,7 +85,7 @@ alb(`<h1 class="a c" style="top:120px;font:170px/.95 K">Mi vida<br>en Sano</h1>`
 alb(pol('crema-batida',70,70,540,-4,'Primero, batir')+pol('lavanda',470,680,540,3,'Después, lavanda 💜')),
 alb(pol('harvest-mano',460,70,540,3,'Vestirlo bonito 🧡')+pol('bolsitas',80,680,540,-4,'Listas para salir')),
 alb(pol('ori-panuelo',140,150,800,-2,'Empacando feliz 🥰','center 20%')),
-alb(pol('ori-lado',140,150,800,2,'Orgullosa de todo esto ✨','center 45%')),
+alb(pol('n-taller',140,150,800,2,'Orgullosa de todo esto ✨','center 12%')),
 alb(`<h1 class="a c" style="top:330px;font:180px/.98 K">Todo hecho<br>a mano,<br>con mi hija<br>al lado ❤️</h1>${logo(CA)}`)];
 
 const T={concierto,detox,jabones,mensajes,desodorante,fragancia,album};

@@ -4,7 +4,7 @@ const src=path.join(__dirname,'../../carrusel-enero/fuente'),b64=f=>fs.readFileS
 const C={crema:['#F9F2E4','#5B4C3C'],rosa:['#C6A291','#3d3226'],oliva:['#4A4B39','#F9F2E4'],beige:['#DACFBA','#5B4C3C'],cafe:['#5B4C3C','#F9F2E4'],navy:['#32425B','#F9F2E4']};
 // [color o 'foto' (pagina completa), frase, remate, archivo, ancho del archivo, recorte x, y, ancho]
 const H=[
-['cafe','Maternar y crear.','Las dos cosas me hacen yo.','ori-abajo',1659,230,640,1150],
+['cafe','Maternar y crear.','Las dos cosas me hacen yo.','n-azul',1932,480,90,1300],
 ['crema','Lo hago con mis manos','y con todo mi corazón.','golden-hour',1449,30,560,1340],
 ['oliva','Mi piel me enseñó','a escucharme.','lavanda',1659,90,200,1300],
 ['rosa','Hija, si un día lees esto:','eres mi mayor orgullo.','abrazo',2212,260,40,980],
@@ -12,7 +12,7 @@ const H=[
 ['beige','Me cuidaba como quien corrige un error.','Hoy me cuido como a alguien que quiero.','ori-crema',2353,630,0,1130],
 ['cafe','Cada pedido lleva','un pedacito de mi casa.','bolsitas',1449,0,60,1449],
 ['crema','Amo lo que hago','y amo por quién lo hago.','soul-hojas',1449,262,700,1000],
-['oliva','Estoy orgullosa','de la mujer que mi hija ve.','ori-lado',1659,320,600,1100],
+['oliva','Estoy orgullosa','de la mujer que mi hija ve.','n-taller',1932,380,60,1250],
 ['rosa','Hecho a mano.','Hecho con paciencia.','harvest-bolsa',1449,100,780,1349],
 ['beige','El secreto de mi crema:','la hago feliz.','crema-batida',1659,100,150,1500],
 ['cafe','No buscaba hacer jabones.','Buscaba sanar.','harvest-arbol',1449,130,800,1200]];
