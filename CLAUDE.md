@@ -20,3 +20,5 @@
 - No cambiar el color de las fotos de Ori: sin filtros. Solo una sombra suave donde va el texto.
 - Carruseles y postales con fotos de Ori: la foto llena toda la imagen y es la protagonista, letra a mano crema grande (Allura con trazo extra para que se lea) y pocos dibujos de linea finos (bolas, estrellas, luces como fuegos artificiales). No le gustaron: franjas de color, marcos crema, letra gruesa en bloque, munequitos de colores. Plantilla: `carrusel-31-dic/fuente/exportar.js`.
 - Carrusel tipo app Notas, comico y venezolano: le gusta. Plantilla: `notas-lavate-las-manos/fuente/exportar.js`. Humor claro, sin mezclar ideas raras (no "huele a hallaca y a jabon").
+- SIEMPRE usar los colores de la marca: crema #F9F2E4, beige #DACFBA, cafe #5B4C3C, cafe del logo #6D5741, cafe medio #876D53, rosa polvo #C6A291, oliva #5B5945, oliva oscuro #4A4B39, salvia #83846E, navy #32425B, azul polvo #84959D, tan #C4A276.
+- Hallaca NO es tamal: no usar el emoji de tamal. Usar el dibujo de hallaca de `notas-lavate-las-manos/fuente/exportar.js` (hoja de platano y pabilo). El pan de jamon tampoco es una baguette.
