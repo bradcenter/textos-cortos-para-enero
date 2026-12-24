@@ -48,3 +48,5 @@
 - Estilo "9 cosas" (`nueve-cosas/`): letra a mano, foto con marco redondeado y numero; portada con Ori real. `fuente/video.js` hace la version en video.
 - Reels hablados: Ori graba y Claude edita. Guiones con frases cortas y preguntas para que conteste con lo suyo; nada de anecdotas inventadas ni promesas de salud. Dias de grabacion: 28 de diciembre, 9 y 23 de enero.
 - Prioridad: mas Reels con historias y gente real que carruseles.
+- Catalogo: a Ori le gusta este estilo, limpio y profesional, y estas fotos. Mantenerlo asi y mostrar TODOS los productos, tambien los que se piden por mensaje.
+- Siempre los colores de la marca y la voz de Ori: calida, venezolana, orgullosa, en primera persona. Mantra: "Yo me elijo, yo me cuido, yo sano."
