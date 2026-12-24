@@ -34,3 +34,4 @@
 - `merch/`: maquetas de franela, totes, taza, gorra y hoja de stickers. Son ideas, no productos a la venta.
 - `merch/vale/`: fotos hechas con IA de Vale, la clienta ideal (persona ficticia), con ideas de merch. Al publicarlas, decir que son ideas hechas con IA y que el merch todavia no existe.
 - Catalogo: `catalogo/catalogo-sano-2027.pdf`, plantilla `catalogo/fuente/exportar.js`. Precios y agotados sacados de shopsano.co en diciembre de 2026. Estilo: papel crema, Cormorant + Jost, fotos reales grandes, sin degradados ni emojis, frases cortas con la voz de Ori.
+- `imprimibles/`: diario de piel, etiquetas y tarjeta del kit "Una cita conmigo" (Rootlight, Lavender Peace, Lavender Soul). Plantilla `imprimibles/fuente/exportar.js`.
