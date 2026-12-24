@@ -50,3 +50,4 @@
 - Prioridad: mas Reels con historias y gente real que carruseles.
 - Catalogo: a Ori le gusta este estilo, limpio y profesional, y estas fotos. Mantenerlo asi y mostrar TODOS los productos, tambien los que se piden por mensaje.
 - Siempre los colores de la marca y la voz de Ori: calida, venezolana, orgullosa, en primera persona. Mantra: "Yo me elijo, yo me cuido, yo sano."
+- Etiquetas, carticas y empaque de productos: siempre en ingles. Los posts siguen en espanol salvo que Ori diga otra cosa.
