@@ -1,0 +1,7 @@
+// "Si este ano compraste algo de Sano... GRACIAS" con velo oscuro parejo y letra al centro.
+// Uso: node velo.js <foto> <salida.png> <alto> <y del texto> [posicion vertical de la foto]
+const {chromium}=require('playwright'),fs=require('fs'),path=require('path'),R=path.join(__dirname,'../../');
+const [,,foto,out,H,y,pos='0%']=process.argv,b=(f,m)=>`data:${m};base64,`+fs.readFileSync(f).toString('base64');
+(async()=>{const br=await chromium.launch(),p=await br.newPage({viewport:{width:1080,height:+H}});
+await p.setContent(`<meta charset=utf-8><style>@font-face{font-family:I;font-weight:800;src:url(${b(R+'carrusel-enero/fuente/inter-latin-800-normal.woff2','font/woff2')})}body{margin:0;width:1080px;height:${H}px;position:relative;overflow:hidden;background:url(${b(foto,'image/png')}) 50% ${pos}/cover}.s{position:absolute;inset:0;background:rgba(26,19,14,.42)}.t{position:absolute;left:0;right:0;top:${y}px;text-align:center;font:800 84px/1.14 I;letter-spacing:-2px;color:#fff;text-shadow:0 2px 16px rgba(20,14,10,.5)}svg{height:74px;vertical-align:-10px;margin-left:16px}</style><div class=s></div><div class=t>Si este año<br>compraste<br>algo de Sano…<br>GRACIAS<svg viewBox="0 0 24 22" fill="#fff"><path d="M12 21.500C4 15 .8 11.300.8 7 .8 3.500 3.500.8 6.800.8c2.100 0 4 1 5.200 2.800C13.200 1.800 15.100.8 17.200.8c3.300 0 6 2.700 6 6.200 0 4.300-3.200 8-11.200 14.500Z"/></svg></div>`);
+await p.evaluate(()=>document.fonts.ready);await p.waitForTimeout(200);await p.screenshot({path:out});await br.close()})();
