@@ -29,3 +29,7 @@
 - `para-telefono/`: todo el calendario en JPG para subir desde el iPhone, nombrado por fecha (`dic26-1.jpg`, `ene04-historia-1.jpg`). Se rehace con `calendario-enero/telefono.py`. Nunca usar el emoji de tamal ni el de baguette: van los dibujos de `notas-lavate-las-manos`.
 - El humor venezolano en formato Notas es lo que mas le gusta a Ori (`notas-lavate-las-manos`, `notas-piel-seca`): frases reales de familia, remate corto, dibujo propio.
 - Ori prefiere su cara REAL en foto: a su gente le gusta. No usar su caricatura salvo que la pida. Dibujos solo para productos y detalles: `ilustraciones-sano/` y `ilustraciones-sano/detalles/` (stickers con borde crema).
+- Estilo favorito de sticker: etiqueta ovalada con borde fino, dos lineas y un detalle a cada lado (`ilustraciones-sano/frases/`, generador `fuente/frases.js`).
+- Frases de Ori: "Adios, violin" y "soy una violinua rescatada" (violin = mal olor de axilas; se usan para el desodorante All Day), "Mija, echate cremita".
+- Logos originales en `marca/`: mantra "Yo me elijo, yo me cuido, yo sano", sello Non Toxic / Pure Healing y logo completo. No redibujarlos.
+- `merch/`: maquetas de franela, totes, taza, gorra y hoja de stickers. Son ideas, no productos a la venta.
