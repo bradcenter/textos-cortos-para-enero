@@ -42,3 +42,5 @@
 - Contactos del catálogo (papá en Venezuela, hermana en Panamá): están en `catalogo/fuente/contactos.local.json`, fuera de GitHub. El PDF con teléfonos tampoco se sube; se copia de su `catalogo-sano-precios.pdf` en Drive si falta.
 - Fotos nuevas de Ori: carpeta de Drive "Sano - Fotos nuevas".
 - Catálogo: la foto de la carta (Ori con su hija, aprobada por Ori) es `catalogo/fuente/fotos/familia.local.jpg`, fuera de GitHub; original en Drive "Sano - Fotos nuevas" como `ori-e-hija-abrazo.jpg`. Luna Sage: vale lo que dice la tienda, no la caja.
+- Cumpleanos y piezas personales: fotos reales y RECIENTES de Ori (las de la carpeta "Sano - Fotos nuevas"). No usar las del saco rosado (`ori-mano`, `ori-lado`, `ori-abajo`): son viejas.
+- Catalogo: lo que mas le gusta es una foto por producto a pagina completa, en manos y con luz calida (como la portada y Ori con Vanilla Dreams), con nombre y precio encima.

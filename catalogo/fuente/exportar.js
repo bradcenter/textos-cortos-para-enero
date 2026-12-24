@@ -25,27 +25,33 @@ pg(full('r-ori','49% 50%'),'#3D3226','#F9F2E4',0);
 // La foto de familia (familia.local.jpg) no se sube a GitHub; esta en Drive como ori-e-hija-abrazo.jpg
 const FA=fs.existsSync(path.join(D,'fotos/familia.local.jpg'))?'familia.local':'r-regalo';
 pg(f(FA,0,0,1080,716,'50% 40%')+t(72,776,380,`<h1 style="font-size:92px">Hola,<br>soy Ori</h1>`)+t(452,784,556,`<p>Sano empezó por los míos. Mi sobrina tenía la piel muy sensible y ninguna crema le funcionaba. Le preparé una con los mismos ingredientes que usaría con mi hija.</p><p style="margin-top:20px">A los pocos días mi hermana me llamó feliz. Ahí entendí que esto podía llegar a más familias.</p><p style="margin-top:20px">Trabajo en lotes pequeños en Cincinnati, Ohio, con ingredientes que puedes leer y entender. Si dudas entre dos, escríbeme y te ayudo a escoger.</p><h3 style="margin-top:28px">Con amor, Ori</h3>`,'font-size:26px;line-height:1.45'),'#4A4B39','#F9F2E4');
-// 4-5 jabones
-pg(full('r-espuma','50% 40%')+sh('#1d130dcc,#1d130d00 34%')+t(72,72,900,'<h1>Jabones</h1>','color:#F9F2E4'),'#3D3226','#F9F2E4');
-const ja=[['Lavender Peace','Lavanda y consuelda. Para piel seca o sensible.'],['Pure Root','Sin aroma ni aceites esenciales.'],['Luna Sage','Carbón, ciprés, lavanda y mandarina.'],['Dark Root','Carbón, cacao, naranja y bergamota.'],['Cool Mint','Menta y mentol. No para bebés ni piel muy sensible.'],['Turmeric Glow','Cúrcuma, vitamina C y carbón. Sin fragancia.'],['Cozy Forest','Semillas de amapola y limón. Exfolia suave.'],['Harvest Hearth','Calabaza, clavo y bergamota. De temporada.']];
-pg(f('r-tres',0,0,1080,620,'50% 30%')+t(72,672,936,`<div style="display:flex;justify-content:space-between;align-items:baseline"><h2>Ocho barras, cuatro onzas</h2><span style="font-size:32px">$6.99 cada una</span></div><div style="display:grid;grid-template-columns:1fr 1fr;column-gap:48px;margin-top:26px">${ja.map(([n,d])=>`<div style="border-top:1.5px solid #3D3226;padding:13px 0 0;height:134px"><h3 style="font-size:33px">${n}</h3><p style="font-size:23px;line-height:1.35;margin-top:3px">${d}</p></div>`).join('')}</div>`));
-// 6 diptico
-pg(f('r-lavender-nieve',0,0,530,1150,'50% 100%')+f('r-cool-mint',550,0,530,1150,'50% 100%')+t(72,1184,430,`<h3>Lavender Peace</h3><p style="font-size:24px">Para calmar la noche</p>`)+t(550,1184,458,`<h3>Cool Mint</h3><p style="font-size:24px">Para despertar la mañana</p>`));
-// 7-8 cara
-pg(f('r-glow',0,0,1080,1130,'50% 100%')+t(72,72,900,'<h1>Cara</h1>')+t(72,1166,936,pd('Sano Glow','Sérum de jojoba, argán, marula y rosa mosqueta.','$29.99')),'#1d130d','#F9F2E4',0);
+// Un producto por pagina: foto completa, nombre y precio encima
+const solo=(foto,n,d,p,m='',pos='50% 50%',tit='',z='')=>pg(full(foto,pos,z)+sh((tit?'#1d130dcc,#1d130d00 30%,':'#1d130d00,')+'#1d130d00 58%,#1d130dd9 84%,#1d130df2')+(tit?t(72,72,936,`<h1>${tit}</h1>`):'')+t(72,1118,936,`<div style="display:flex;justify-content:space-between;align-items:baseline"><h2 style="font-size:76px">${n}</h2><span style="font-size:40px">${p}</span></div><p style="font-size:30px;line-height:1.4;margin-top:14px;max-width:800px">${d}${m?` ${m}.`:''}</p>`),'#1d130d','#F9F2E4',0);
+const lista=(L,h=134)=>L.map(([n,d,p])=>`<div style="border-top:1.5px solid;padding:13px 0 0;height:${h}px"><div style="display:flex;justify-content:space-between;align-items:baseline"><h3 style="font-size:36px">${n}</h3><span>${p||''}</span></div><p style="font-size:25px;line-height:1.35;margin-top:3px">${d}</p></div>`).join('');
+const ja=[['Lavender Peace'],['Luna Sage'],['Cool Mint'],['Harvest Hearth'],['Pure Root','Sin aroma ni aceites esenciales.'],['Dark Root','Carbón, cacao, naranja y bergamota.'],['Turmeric Glow','Cúrcuma, vitamina C y carbón. Sin fragancia.'],['Cozy Forest','Semillas de amapola y limón. Exfolia suave.']];
+// jabones
+pg(full('r-espuma','50% 40%')+sh('#1d130dcc,#1d130d00 34%')+t(72,72,936,'<h1>Jabones</h1><p style="font-size:34px;margin-top:10px">Barras de cuatro onzas, $6.99</p>'),'#3D3226','#F9F2E4',0);
+solo('m-lavanda','Lavender Peace','Lavanda y consuelda. Para piel seca o sensible.','$6.99','','50% 78%');
+solo('m-luna','Luna Sage','Carbón, ciprés, lavanda y mandarina.','$6.99','','50% 100%');
+solo('r-cool-mint','Cool Mint','Menta y mentol. No para bebés ni piel muy sensible.','$6.99','','50% 100%');
+solo('r-harvest','Harvest Hearth','Calabaza, clavo y bergamota. De temporada.','$6.99','','50% 32%');
+pg(f('r-tres',0,0,1080,700,'50% 30%')+t(72,760,936,`<h2>Y cuatro más</h2><div style="margin-top:26px">${lista(ja.slice(4).map(([n,d])=>[n,d,'$6.99']),124)}</div>`));
+// cara
+solo('r-glow','Sano Glow','Sérum de jojoba, argán, marula y rosa mosqueta.','$29.99','','50% 40%','Cara');
 pg(f('r-duo',0,0,1080,900,'50% 60%')+t(72,956,444,pd('Soft Root','Crema para la cara con tallow y karité, sin ningún aroma. Para la piel más delicada.','$24.99'))+t(564,956,444,pd('Lavender Soul','Crema para la cara con tallow, karité y lavanda. Para cerrar el día.','$24.99')),'#3D3226','#F9F2E4');
-pg(f('r-soul',0,0,600,980,'50% 48%')+t(660,500,348,pd('Soul Morning','Crema con café recién molido, tallow y jojoba. La de la mañana.','$29.99'))+f('r-rose',660,880,420,518,'50% 62%')+t(72,1080,528,pd('Dream Rose','Bálsamo de noche con bakuchiol, para antes de dormir.','$37.99','2 oz')),'#DACFBA');
-// 10-11 cuerpo
-pg(f('r-manos-vanilla',0,0,1080,1130,'50% 60%')+sh('#1d130db3,#1d130d00 34%')+t(72,72,900,'<h1>Cuerpo</h1>')+t(72,1166,936,pd('Vanilla Dreams','Mantequilla corporal con cacao, vainilla y canela.','$39.99','8 oz')),'#3D3226','#F9F2E4',0);
-pg(f('t02-1',0,0,1080,1000,'50% 50%')+t(72,1056,936,pd('Golden Hour','Mantequilla corporal con calabaza, naranja dulce, clavo y vainilla.','$36.99','8 oz')));
-// 12 cuidar
-pg(f('r-rash',0,0,1080,960,'50% 46%')+t(72,1010,290,pd('Rash Calm','Caléndula, karité y zinc. La de mi hija y mi sobrina.','$27.99'),'font-size:24px')+t(395,1010,290,pd('Rescue Balm','Árnica, karité y ricino. Para tener a mano.','$26.00','2 oz'))+t(718,1010,290,pd('Deep Breath','Mentol, eucalipto y lavanda.','$19.99','2 oz')),'#84959D;font-size:24px','#241F1A');
-// 13 violin
-pg(f('all-day',0,0,1080,1130,'50% 58%')+t(72,72,936,'<h1 style="font-size:122px">¡Adiós,<br>violín!</h1>')+t(72,1166,936,pd('All Day','Desodorante en crema, sin aroma y sin aluminio, con karité, coco y arcilla.','$11.99')),'#1c100c','#F9F2E4',0);
-// 14 cabello
-pg(f('r-shampoos',0,0,1080,760,'50% 40%')+t(72,808,444,`<h1 style="font-size:104px">Cabello</h1><p class="d" style="margin-top:22px">Shampoo sólido, $17.99.<br>Los tres juntos, $47.99.</p>`)+t(564,820,444,[['Green Flow','Menta y romero'],['Herbal Flow','Lavanda, romero y geranio'],['Detox Flow','Carbón y pino, para raíz grasa'],['Moonlight Reset','Mascarilla de noche, $35.99'],['Rosemary & Nettle','Aceite, 2 fl oz, $35.00']].map(([n,d])=>`<div style="border-top:1.5px solid;padding:11px 0 0;height:98px"><h3 style="font-size:32px">${n}</h3><p style="font-size:23px;line-height:1.3">${d}</p></div>`).join('')),'#83846E','#1F1D15');
-// 15 color y vela
-pg(f('t18-1',0,0,1080,930,'50% 60%')+t(72,984,444,pd('Terra Duo','Dos tonos con pigmentos botánicos y minerales: un bronce tibio y un rosa terracota.','$34.99'))+t(564,984,444,pd('Rootlight','Vela de soya orgánica, karité y lavanda pura.','$26.99','4 oz')),'#C6A291','#33231B');
+solo('r-soul','Soul Morning','Crema con café recién molido, tallow y jojoba. La de la mañana.','$29.99','','50% 46%','','transform:scale(1.35);transform-origin:52% 48%;');
+solo('r-rose','Dream Rose','Bálsamo de noche con bakuchiol, para antes de dormir.','$37.99','2 oz','50% 45%');
+// cuerpo
+solo('r-manos-vanilla','Vanilla Dreams','Mantequilla corporal con cacao, vainilla y canela.','$39.99','8 oz','50% 60%','Cuerpo');
+solo('t02-1','Golden Hour','Mantequilla corporal con calabaza, naranja dulce, clavo y vainilla.','$36.99','8 oz');
+solo('r-rash','Rash Calm','Caléndula, karité y zinc. La de mi hija y mi sobrina.','$27.99','','50% 50%');
+pg(full('all-day','50% 58%')+sh('#1d130d66,#1d130d00 30%,#1d130d00 66%,#1d130de6 86%')+t(72,72,936,'<h1 style="font-size:122px">¡Adiós,<br>violín!</h1>')+t(72,1118,936,`<div style="display:flex;justify-content:space-between;align-items:baseline"><h2 style="font-size:76px">All Day</h2><span style="font-size:40px">$11.99</span></div><p style="font-size:30px;line-height:1.4;margin-top:14px;max-width:800px">Desodorante en crema, sin aroma y sin aluminio, con karité, coco y arcilla.</p>`),'#1c100c','#F9F2E4',0);
+// cabello
+solo('r-green','Green Flow','Shampoo sólido con menta y romero.','$17.99','','50% 40%','Cabello');
+pg(f('r-shampoos',0,0,1080,790,'50% 40%')+t(72,846,936,`<h2>Los tres juntos, $47.99</h2><div style="margin-top:26px">${lista([['Herbal Flow','Lavanda, romero y geranio.','$17.99'],['Detox Flow','Carbón y pino, para raíz grasa.','$17.99']],124)}</div>`),'#83846E','#1F1D15');
+// color, y lo que todavia no tiene foto propia
+pg(f('t18-1',0,0,1080,1010,'50% 60%')+t(72,1062,936,pd('Terra Duo','Dos tonos con pigmentos botánicos y minerales: un bronce tibio y un rosa terracota.','$34.99')),'#C6A291','#33231B');
+pg(t(72,72,936,'<h1>También<br>lo hago yo</h1>')+t(72,420,936,lista([['Rescue Balm','Árnica, karité y ricino. Para tener a mano. 2 oz.','$26.00'],['Deep Breath','Mentol, eucalipto y lavanda. 2 oz.','$19.99'],['Moonlight Reset','Mascarilla de noche para el cabello.','$35.99'],['Rosemary & Nettle','Aceite para el cabello. 2 fl oz.','$35.00'],['Rootlight','Vela de soya orgánica, karité y lavanda pura. 4 oz.','$26.99']],160)),'#4A4B39','#F9F2E4');
 // 16 regalos
 pg(f('r-regalo',0,0,1080,640,'50% 66%')+t(72,690,936,`<h1 style="font-size:104px">Regalos</h1><div style="display:grid;grid-template-columns:1fr 1fr;column-gap:48px;margin-top:34px">${[['Ritual Sano','Sano Glow y Lavender Soul','$49.99'],['Ritual Completo','Lavender Peace, Lavender Soul y Sano Glow','$54.99'],['Completo sin aroma','Pure Root, Soft Root y Sano Glow','$54.99'],['Mini Trio','Lavender Soul, Soul Morning y Soft Root','$35.99'],['Baby Bundle','Rash Calm, Pure Root y Soft Root','$54.99'],['Gift card','Digital, llega por email','$25 a $100']].map(([n,d,p])=>`<div style="border-top:1.5px solid;padding:13px 0 0;height:142px"><div style="display:flex;justify-content:space-between;align-items:baseline"><h3 style="font-size:33px">${n}</h3><span>${p}</span></div><p style="font-size:23px;line-height:1.35;margin-top:3px">${d}</p></div>`).join('')}</div>`),'#F9F2E4');
 // 17 precios
