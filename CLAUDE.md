@@ -26,3 +26,4 @@
 - Caricatura de Ori: `ilustraciones-sano/ori-caricatura.png` (sin fondo), se genera con `fuente/ori.js`. Usarla en carruseles comicos y tipo Notas.
 - La primera caricatura no se parecia (lo dijo su hija). La cara actual esta medida sobre `ori-panuelo.jpg`: no volver a una cara generica.
 - Imagenes para el telefono: JPG de 1080 px de ancho, sRGB, `yuvj420p` (4:2:0), baseline. En `yuvj444p` a 2160 px Instagram respondio "Could not open photo".
+- `para-telefono/`: todo el calendario en JPG para subir desde el iPhone, nombrado por fecha (`dic26-1.jpg`, `ene04-historia-1.jpg`). Se rehace con `calendario-enero/telefono.py`. Nunca usar el emoji de tamal ni el de baguette: van los dibujos de `notas-lavate-las-manos`.

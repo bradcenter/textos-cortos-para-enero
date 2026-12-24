@@ -1,14 +1,15 @@
 // Carrusel "Navidad en enero", PNG 1080x1350. Uso: node navidad-en-enero/fuente/exportar.js
 const {chromium}=require('playwright'),fs=require('fs'),path=require('path');
+const _n=fs.readFileSync(path.join(__dirname,'../../notas-lavate-las-manos/fuente/exportar.js'),'utf8'),dib=(k,w)=>new Function(_n.slice(_n.indexOf('const hilo='),_n.indexOf('// jabon Sano'))+';return '+k)().replace(/width=\d+ height=\d+/,`width=${w}`).replace('style="','style="vertical-align:middle;');
 const src=path.join(__dirname,'../../carrusel-enero/fuente'),b64=f=>fs.readFileSync(f).toString('base64'),s=f=>b64(path.join(src,f));
 const O=['#4A4B39','#F9F2E4'],K=['#F9F2E4','#4A4B39'],R=['#C6A291','#3d3226'],B=['#5B4C3C','#F9F2E4'];
 // [colores o foto, texto (| = salto), emojis, tamano]
 const L=[
 ['arbol','NORMALICEMOS|SEGUIR CELEBRANDO|NAVIDAD EN ENERO','🎄🇻🇪✨',104],
 [O,'El arbolito|se queda|hasta que|yo diga.','🎄',138],
-[K,'Todavía quedan|hallacas en|el congelador.|Sigue siendo|diciembre.','🫔❄️',118],
+[K,'Todavía quedan|hallacas en|el congelador.|Sigue siendo|diciembre.',dib('hallaca',250)+' ❄️',118],
 [R,'Las gaitas|no tienen fecha|de vencimiento.','🎶🥁',124],
-[B,'El último pedacito|de pan de jamón|se celebra.','🥖🤎',112],
+[B,'El último pedacito|de pan de jamón|se celebra.',dib('pan',270)+' 🤎',112],
 ['adornos','Cuando estás lejos,|alargar la Navidad|es quedarte|un ratito más|en casa.','🇻🇪❤️',104]];
 (async()=>{const b=await chromium.launch(),p=await b.newPage({viewport:{width:1080,height:1350}});
 for(let i=0;i<L.length;i++){const[c,t,e,z]=L[i],foto=typeof c=='string',[bg,ink]=foto?['#2d2218','#F9F2E4']:c,cen=foto?'center':'left';

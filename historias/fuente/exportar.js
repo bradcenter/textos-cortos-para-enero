@@ -1,5 +1,6 @@
 // Stories 1080x1920 en secuencias de tres, con espacio libre para el sticker. Uso: node historias/fuente/exportar.js
 const {chromium}=require('playwright'),fs=require('fs'),path=require('path');
+const _n=fs.readFileSync(path.join(__dirname,'../../notas-lavate-las-manos/fuente/exportar.js'),'utf8'),dib=(k,w)=>new Function(_n.slice(_n.indexOf('const hilo='),_n.indexOf('// jabon Sano'))+';return '+k)().replace(/width=\d+ height=\d+/,`width=${w}`).replace('style="','style="vertical-align:middle;');
 const R=path.join(__dirname,'../..'),src=path.join(R,'carrusel-enero/fuente'),b=f=>fs.readFileSync(f).toString('base64'),s=f=>b(path.join(src,f));
 const foto=n=>`url(data:image/jpeg;base64,${b(path.join(R,'carruseles-estilos/fuente/fotos',n+'.jpg'))})`;
 const CR='#F9F2E4',OL='#4A4B39',RO='#C6A291',CA='#5B4C3C',BE='#DACFBA',OS='#3d2218';
@@ -18,7 +19,7 @@ const D=(t,a,x)=>`<style>body{background:${CR}}</style>${tx(t,112,290,OS)}${[[a,
 const po=(f,x,y,w,r,pos)=>`<div class=a style="left:${x}px;top:${y}px;width:${w}px;background:#fff;padding:22px 22px 70px;transform:rotate(${r}deg);box-shadow:0 14px 34px rgba(61,34,24,.28)"><div style="height:${w*.95}px;background:${foto(f)} ${pos}/cover"></div></div>`;
 const S6=()=>`<style>body{background:${BE} radial-gradient(rgba(91,76,60,.16) 2px,transparent 2.5px) 0 0/34px 34px}</style>${tx('Lo que me salvó<br>esa noche',116,240,CA,'K')}${po('concierto-amigas',70,520,500,-5,'50% 62%')}${po('all-day-claro-1',530,600,480,5,'50% 65%')}<div class=a style="left:170px;top:1175px;font:64px/1.28 K,'Noto Color Emoji';color:${CA}">✅ Grité, salté y bailé<br>✅ Sudé como nunca 😅<br>✅ Axilas frescas, de pana 😎</div>`;
 const T={
-'1-nochebuena':[F('bolsitas','Feliz<br>Nochebuena 🎄','Hoy el corazón está en varios<br>países a la vez.'),Q('En mi mesa<br>no puede<br>faltar… 🫔',OL,CR,150),Q('¿A quién<br>tienes lejos<br>hoy? ❤️',RO,OS,150)],
+'1-nochebuena':[F('bolsitas','Feliz<br>Nochebuena 🎄','Hoy el corazón está en varios<br>países a la vez.'),Q('En mi mesa<br>no puede<br>faltar…<br>'+dib('hallaca',420),OL,CR,150),Q('¿A quién<br>tienes lejos<br>hoy? ❤️',RO,OS,150)],
 '2-conoceme':[F('ori-frasco','Hola, soy Ori 🤎','Hago Sano con mis manos.','center 25%'),Q('Empecé<br>cuidando a<br>los míos.<br><br>Hoy cuido a<br>muchas<br>familias. 🥹',CR,OS,132),P('ori-panuelo','Pregúntame lo que quieras','center 20%')],
 '3-detras-de-sano':[P('crema-batida','¿Qué estoy batiendo? 👀'),F('lavanda','Crema con<br>lavanda 💜','La decoro una por una.'),Q('¿Cuánto<br>te gusta<br>este olor? 💜',CA,CR,150)],
 '4-mama-y-marca':[F('ori-lado','Maternando y creando.','Las dos cosas me hacen yo. ✨','center 40%'),Q('¿Tus hijos<br>también son<br>tu equipo de<br>trabajo? 😂',BE,OS,140),Q('¿Qué quieres<br>que tus hijos<br>recuerden<br>de ti? 🤎',OL,CR,136)],
