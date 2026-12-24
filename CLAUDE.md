@@ -32,3 +32,4 @@
 - Frases de Ori: "Adios, violin" y "soy una violinua rescatada" (violin = mal olor de axilas; se usan para el desodorante All Day), "Mija, echate cremita", "Chama, tienes la piel bellisima, me encanta, tienes la piel hermosa".
 - Logos originales en `marca/`: mantra "Yo me elijo, yo me cuido, yo sano", sello Non Toxic / Pure Healing y logo completo. No redibujarlos.
 - `merch/`: maquetas de franela, totes, taza, gorra y hoja de stickers. Son ideas, no productos a la venta.
+- `merch/vale/`: fotos hechas con IA de Vale, la clienta ideal (persona ficticia), con ideas de merch. Al publicarlas, decir que son ideas hechas con IA y que el merch todavia no existe.
