@@ -53,3 +53,4 @@
 - Etiquetas, carticas y empaque de productos: siempre en ingles. Los posts siguen en espanol salvo que Ori diga otra cosa.
 - Los rituales (Ritual Sano, Ritual Completo, sin aroma, Mini Trio, Baby Bundle) son parte de la tienda y se venden todo el ano: NUNCA presentarlos como regalo.
 - Catalogo horizontal `catalogo/fuente/premium.js`: basado en el diseno que Ori encargo en Canva (portada con logo gigante, arco, secciones numeradas, tarjetas de colores). El PDF lleva telefonos: nunca subirlo aqui.
+- No cortar el logo de Sano, la cara de Ori ni los frascos en ningun diseno: siempre completos y derechos (lo pidio Ori).
