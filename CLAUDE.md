@@ -46,3 +46,5 @@
 - Catalogo: lo que mas le gusta es una foto por producto a pagina completa, en manos y con luz calida (como la portada y Ori con Vanilla Dreams), con nombre y precio encima.
 - Las companeras del taller (la tia de Ori y Valentina) estan de acuerdo en salir en Instagram (confirmado por Ori el 24 de diciembre de 2026). Sus videos no se suben a este repositorio sin preguntar.
 - Estilo "9 cosas" (`nueve-cosas/`): letra a mano, foto con marco redondeado y numero; portada con Ori real. `fuente/video.js` hace la version en video.
+- Reels hablados: Ori graba y Claude edita. Guiones con frases cortas y preguntas para que conteste con lo suyo; nada de anecdotas inventadas ni promesas de salud. Dias de grabacion: 28 de diciembre, 9 y 23 de enero.
+- Prioridad: mas Reels con historias y gente real que carruseles.
