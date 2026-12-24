@@ -35,3 +35,5 @@
 - `merch/vale/`: fotos hechas con IA de Vale, la clienta ideal (persona ficticia), con ideas de merch. Al publicarlas, decir que son ideas hechas con IA y que el merch todavia no existe.
 - Catalogo: `catalogo/catalogo-sano-2027.pdf`, plantilla `catalogo/fuente/exportar.js`. Precios y agotados sacados de shopsano.co en diciembre de 2026. Estilo: papel crema, Cormorant + Jost, fotos reales grandes, sin degradados ni emojis, frases cortas con la voz de Ori.
 - `imprimibles/`: diario de piel, etiquetas y tarjeta del kit "Una cita conmigo" (Rootlight, Lavender Peace, Lavender Soul). Plantilla `imprimibles/fuente/exportar.js`.
+- Catalogo rehecho como lookbook: fotos reales de Ori a pagina completa (no las de estudio de la tienda), Gilda Display + Jost, paginas de color de marca, pocas palabras. Eso es lo que Ori llama "hecho por un disenador y no por AI".
+- Tarjetas y etiquetas: como la postal de Navidad, foto real llenando la pieza, letra Allura y lineas finas; lo de escribir va en papel claro.
