@@ -24,3 +24,4 @@
 - Hallaca NO es tamal: no usar el emoji de tamal. Usar el dibujo de hallaca de `notas-lavate-las-manos/fuente/exportar.js` (hoja de platano y pabilo). El pan de jamon tampoco es una baguette.
 - A Ori le encantan las ilustraciones de sus productos (jabones con burbujas y frascos, con el logo original). Estan en `ilustraciones-sano/` con fondo transparente: usarlas en carruseles en vez de emojis.
 - Caricatura de Ori: `ilustraciones-sano/ori-caricatura.png` (sin fondo), se genera con `fuente/ori.js`. Usarla en carruseles comicos y tipo Notas.
+- La primera caricatura no se parecia (lo dijo su hija). La cara actual esta medida sobre `ori-panuelo.jpg`: no volver a una cara generica.
