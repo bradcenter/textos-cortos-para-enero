@@ -54,3 +54,5 @@
 - Los rituales (Ritual Sano, Ritual Completo, sin aroma, Mini Trio, Baby Bundle) son parte de la tienda y se venden todo el ano: NUNCA presentarlos como regalo.
 - Catalogo horizontal `catalogo/fuente/premium.js`: basado en el diseno que Ori encargo en Canva (portada con logo gigante, arco, secciones numeradas, tarjetas de colores). El PDF lleva telefonos: nunca subirlo aqui.
 - No cortar el logo de Sano, la cara de Ori ni los frascos en ningun diseno: siempre completos y derechos (lo pidio Ori).
+- Fotos familiares y de momentos especiales: la foto llena la lámina y encima van solo dibujos de línea blanca muy fina (hilo, estrellas, corazones, objetos de la foto) con letra Allura. Nada de caricaturas de color, fondos beige ni láminas de solo texto. Pocas láminas (3). Plantilla: `navidad-en-pijama/fuente/fina.js`.
+- Los textos que más conectan suenan a Ori hablando: "uno está aquí y allá al mismo tiempo".
