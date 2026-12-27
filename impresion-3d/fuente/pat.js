@@ -1,0 +1,11 @@
+// Estampado de arcos con la hojita y caras de la caja, en 2 combinaciones
+const {chromium}=require('playwright'),fs=require('fs');const b=f=>fs.readFileSync(f).toString('base64'),R='/home/user/textos-cortos-para-enero/marca/';
+const hoja=fs.readFileSync('hoja.svg','utf8'),vb=hoja.match(/viewBox="([^"]+)"/)[1].split(' ').map(Number),d=hoja.match(/ d="([^"]+)"/)[1];
+const CO={oliva:['#4A4B39','#C4A276','#C6A291','#F9F2E4'],vino:['#6E2B35','#C6A291','#E7CFC4','#6E2B35'],crema:['#F9F2E4','#C6A291','#DACFBA','#5B4C3C']};
+const arco=(x,y,w,c)=>{const g=[0,1,2].map(i=>{const r=w/2-i*w*.085;return`<path d="M${x-r} ${y+w*.62}V${y}A${r} ${r} 0 0 1 ${x+r} ${y}V${y+w*.62}" fill="none" stroke="${c}" stroke-width="${w*.014}"/>`}).join('');const k=w*.3/vb[2];return g+`<path transform="translate(${x-w*.15} ${y-w*.06}) scale(${k})" d="${d}" fill="${c}" fill-rule="evenodd"/>`};
+const pat=(W,H,w,bg,c)=>{let s='';const h=w*.62+w*.5;for(let j=-1;j*h*.985<H+h;j++)for(let i=-1;i*w<W+w;i++){const x=i*w+(j&1?w/2:0),y=j*h*.985+w*.5;s+=`<g><rect x="${x-w/2}" y="${y-w/2}" width="${w}" height="${h}" fill="none"/>`+arco(x+w/2,y,w*.94,c)+'</g>'}return`<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}"><rect width="100%" height="100%" fill="${bg}"/>${s}</svg>`};
+(async()=>{const br=await chromium.launch(),p=await br.newPage();const sh=async(n,w,h,html)=>{await p.setViewportSize({width:w,height:h});await p.setContent('<style>body{margin:0}svg{display:block}</style>'+html);await p.screenshot({path:'marca/'+n+'.png'})};
+const M=(c,w,h,x,y,f='sano-crema')=>`<div style="position:absolute;left:${x}px;top:${y}px;width:${w}px;height:${h}px;background:${c};-webkit-mask:url(data:image/png;base64,${b(R+f+'.png')}) center/contain no-repeat"></div>`;
+for(const k in CO){const[a,l,s,t]=CO[k];await sh('estampado-'+k,1200,1200,pat(1200,1200,200,a,l));await sh('tapa-'+k,1400,1000,pat(1400,1000,200,a,l));await sh('frente-'+k,1400,420,`<div style="width:1400px;height:420px;background:${s}"></div>`+M(t,420,140,490,140));
+await sh('etiq-'+k,1600,265,pat(1600,265,80,a,l)+`<div style="position:absolute;left:570px;top:0;width:460px;height:265px;background:${s}"></div>`+M(t,220,200,690,32,'logo-completo-cafe'))}
+await br.close()})();
