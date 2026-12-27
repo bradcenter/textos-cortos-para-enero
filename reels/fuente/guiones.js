@@ -23,10 +23,10 @@ module.exports={
 ['4223',0,2.4,2.8,230,'Y con orgullo.']],fin:['#4A4B39','Lo hecho<br>con amor<br>se nota.']},
 'de-mis-manos-a-tu-casa':{tomas:[
 ['4892',0,3.2,3.4,230,'Esta bolsita<br>va para tu casa.'],
-['4874',0,3.1,3.0,230,'Adentro va algo<br>hecho a mano.'],
+['4874',0,3.1,3.0,230,'Adentro va algo<br>que escogí para ti.'],
 ['4220',0.5,3.2,3.4,230,'Con el mismo cuidado<br>que pongo en la mía.'],
 ['4492',0,1.2,2.4,230,'Y con todo<br>mi orgullo.'],
-['4875',0.5,3.0,3.4,970,'Gracias<br>por recibirme.']],fin:['#4A4B39','Hecho a mano.<br>Hecho con<br>amor.']},
+['4875',0.5,3.0,3.4,970,'Gracias<br>por recibirme.']],fin:['#4A4B39','Empacado<br>por mí.<br>Con amor.']},
 'de-mi-familia-a-la-tuya':{tomas:[
 ['4482',0.8,3.2,3.4,1310,'Por ellos<br>empezó Sano.'],
 ['4466',0,2.8,3.0,1310,'Mi hija,<br>siempre a mi lado.'],
