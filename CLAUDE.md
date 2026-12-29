@@ -60,3 +60,4 @@
 - Sistema de marca 2027: `marca/sistema.js` hace el PDF (logo, colores, letras, voz, fotos, Instagram, empaque). El PDF lleva fotos de familia: no subirlo. Estampado de arcos con la hojita en `marca/estampado/`.
 - San Valentin: petalo #E7CFC4, rosa polvo #C6A291, rosa viejo #B5766F, rojo granada #9C3A34, vino #6E2B35. Nada de rojo brillante, fucsia ni rosado chicle.
 - Los jabones los hace un fabricante: no decir que Ori los hace a mano. Si se puede decir "escogido y empacado por mi".
+- `merch/real-*.jpg`: maquetas realistas del merch, hechas en Blender (`pip install bpy`, gratis, sin IA) con `merch/fuente/estudio-3d/`. Son maquetas: decirlo si se publican, los productos aun no existen.
