@@ -61,3 +61,6 @@
 - San Valentin: petalo #E7CFC4, rosa polvo #C6A291, rosa viejo #B5766F, rojo granada #9C3A34, vino #6E2B35. Nada de rojo brillante, fucsia ni rosado chicle.
 - Los jabones los hace un fabricante: no decir que Ori los hace a mano. Si se puede decir "escogido y empacado por mi".
 - `merch/real-*.jpg`: maquetas realistas del merch, hechas en Blender (`pip install bpy`, gratis, sin IA) con `merch/fuente/estudio-3d/`. Son maquetas: decirlo si se publican, los productos aun no existen.
+
+## Estilo retro (aprobado para carruseles, historias y reseñas)
+Plantillas en `estilo-retro/fuente/`. Letra Caprasimo y Livvic, rayos de dos tonos (rosa polvo, oliva, navy, tan), recortes con borde crema tipo sticker, estrellas y tabla con líneas. Guion: gancho en foto, frase en arco, respuesta, producto, tabla, cierre con tarjeta crema. Las fotos y recortes no se guardan aquí. Las reseñas siempre son reales y publicadas; nunca frases que prometan curar, ni reseñas de familia sin decirlo.
